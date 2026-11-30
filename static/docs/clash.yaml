@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-11-30T14:04:12.355398+00:00'
+generated-at: '2026-11-30T15:03:19.838491+00:00'
 proxies:
 - name: FREE-US-au-ea917d
   type: ss
@@ -21,69 +21,41 @@ proxies:
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
-- name: FREE-US-au-bdbd71
-  type: vmess
-  server: 162.251.60.97
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-2fc555
+- name: FREE-US-au-03c673
   type: ss
-  server: 40.160.86.43
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: FREE-US-au-2f9251
-  type: ss
-  server: 67.220.73.247
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: DGjtV63aPW3E
-- name: FREE-US-au-04624e
-  type: ss
-  server: 15.204.246.108
-  port: 8881
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: FREE-US-au-7e4f89
-  type: ss
-  server: 38.128.66.32
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-70580e
-  type: ss
-  server: 38.121.43.231
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-bb00bb
-  type: ss
-  server: 98.98.79.198
+  server: 107.151.182.197
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: FREE-US-au-505e3c
-  type: vmess
-  server: 38.128.66.249
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-8c1d7d
+- name: FREE-US-au-e86182
   type: ss
-  server: 38.22.17.214
+  server: 107.151.182.253
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: FREE-US-au-540329
+  type: ss
+  server: 149.40.57.134
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-026d64
+- name: FREE-US-au-09a514
   type: ss
-  server: 38.64.138.135
+  server: 38.121.43.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 06
+  type: http
+  server: 172.64.69.89
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: FREE-US-au-70580e
+  type: ss
+  server: 38.121.43.231
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -93,89 +65,122 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-df614e
+- name: FREE-US-au-8c1d7d
   type: ss
-  server: 108.181.133.138
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
-- name: FREE-US-au-09a514
-  type: ss
-  server: 38.121.43.18
+  server: 38.22.17.214
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-e86182
+- name: FREE-US-au-2f9251
   type: ss
-  server: 107.151.182.253
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+- name: FREE-US-au-7e4f89
+  type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-33e09a
+  type: ss
+  server: 149.40.57.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-8fc6be
+  type: ss
+  server: 193.151.160.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-5bff0e
+  type: ss
+  server: 38.91.107.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-e92624
+  type: ss
+  server: 138.199.42.68
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: FREE-US-au-787aac
+- name: FREE-US-au-4609bf
   type: ss
-  server: 37.19.198.243
+  server: 173.244.56.6
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
-- name: FREE-US-au-52b9b9
-  type: vless
-  server: 45.138.100.248
-  port: 10443
-  uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
-- name: FREE-US-au-03c673
+- name: 🇺🇸 美国 | USA 6
+  server: 142.249.78.7
+  port: 10696
+  type: hysteria2
+  password: 367513f0
+  auth: 367513f0
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: FREE-US-au-db9a93
   type: ss
-  server: 107.151.182.197
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: FREE-US-au-ecd52a
-  type: vmess
-  server: 38.64.138.187
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
+  server: 169.197.140.247
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: FREE-US-au-fd54e1
   type: ss
   server: 15.204.246.111
   port: 5498
   cipher: aes-256-gcm
   password: lGqs95QkFHo2NV
-- name: FREE-US-au-6eb27e
-  type: vmess
-  server: 38.128.66.241
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: 🇺🇸 美国 | USA 2
-  server: 162.159.254.201
+- name: FREE-US-au-e92a58
+  type: ss
+  server: 95.215.201.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-2f0060
+  type: ss
+  server: 15.204.246.107
+  port: 8888
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+- name: FREE-US-au-2fc555
+  type: ss
+  server: 40.160.86.43
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: FREE-US-au-04624e
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: FREE-US-au-026d64
+  type: ss
+  server: 38.64.138.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-787aac
+  type: ss
+  server: 37.19.198.243
   port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: FREE-US-au-464ff2
   type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  tls: true
-  alpn:
-  - http/1.1
-  servername: freeceshi6.frii.site
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-    headers:
-      Host: freeceshi6.frii.site
-  udp: true
-- name: US - zhuhai.uk 06
-  type: http
-  server: 172.64.69.89
+  server: 38.145.220.193
   port: 443
-  username: 'null'
-  password: 'null'
   tls: true
-  skip-cert-verify: true
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  client-fingerprint: random
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
 - name: 🇺🇸US_1|577KB/s
   port: 443
   server: 172.64.69.89
@@ -183,15 +188,198 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: FREE-US-au-db9a93
+- name: FREE-US-au-d748c3
   type: ss
-  server: 169.197.140.247
+  server: 169.197.142.68
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-64584d
+  type: vmess
+  server: 38.22.17.251
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-5945a6
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  cipher: aes-128-gcm
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-US-au-15a441
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-US-au-b3ed0c
+  type: vmess
+  server: 172.111.36.244
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-1070ad
+  type: vmess
+  server: 172.111.36.123
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-faac5a
+  type: vmess
+  server: 167.88.63.99
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: 🇺🇸 美国 | USA 4
+  server: 37.123.193.151
+  port: 4942
+  type: hysteria2
+  password: 9263c76e
+  auth: 9263c76e
+  sni: www.bing.com
+  skip-cert-verify: true
 - name: FREE-US-au-e53ed4
   type: vmess
   server: 167.88.63.39
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-0fb8f8
+  type: vmess
+  server: 172.111.36.137
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-8cedb5
+  type: ss
+  server: 38.91.107.57
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-bb00bb
+  type: ss
+  server: 98.98.79.198
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: FREE-US-au-cb4694
+  type: ss
+  server: 107.155.57.11
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: FREE-US-au-df614e
+  type: ss
+  server: 108.181.133.138
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+- name: FREE-US-au-2b9d1e
+  type: vmess
+  server: 172.111.36.147
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-94909e
+  type: ss
+  server: 162.251.62.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-667874
+  type: vmess
+  server: 38.22.17.64
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-15a3e9
+  type: vmess
+  server: 167.88.63.47
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-b0d955
+  type: vmess
+  server: 38.22.17.197
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: US - zhuhai.uk 03
+  type: http
+  server: 138.199.35.199
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 04
+  type: http
+  server: 138.199.35.213
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.213
+  skip-cert-verify: true
+- name: FREE-US-au-b2cb9b
+  type: vmess
+  server: 162.251.62.35
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: US - zhuhai.uk 05
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.211
+  skip-cert-verify: true
+- name: FREE-US-au-373f57
+  type: ss
+  server: 38.143.66.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-2efb5b
+  type: vmess
+  server: 216.106.182.225
   port: 1270
   cipher: auto
   tls: true
@@ -207,22 +395,34 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-US-au-d748c3
-  type: ss
-  server: 169.197.142.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-50e82b
+- name: FREE-US-au-ecd52a
   type: vmess
-  server: 67.220.85.46
+  server: 38.64.138.187
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-c0500c
+  type: vmess
+  server: 67.220.95.49
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-CA-au-ada29c
+  type: vmess
+  server: 23.162.200.198
   port: 18000
   cipher: auto
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
-- name: FREE-US-au-b3ed0c
+- name: FREE-US-au-4ff8d9
   type: vmess
-  server: 172.111.36.244
+  server: 38.22.17.89
   port: 1270
   cipher: auto
   tls: true
@@ -238,9 +438,236 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-US-au-b0d955
+- name: FREE-US-au-11fc5e
+  type: vless
+  server: 199.7.140.201
+  port: 443
+  tls: true
+  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
+    short-id: ''
+  servername: www.cloudflare.com
+- name: FREE-US-au-e8a110
   type: vmess
-  server: 38.22.17.197
+  server: 162.251.62.42
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-7f7e2c
+  type: vless
+  server: 18.144.176.31
+  port: 443
+  tls: true
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+  flow: xtls-rprx-vision
+  servername: www.amd.com
+- name: FREE-US-au-fd214b
+  type: vmess
+  server: 23.150.152.65
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-7e7aac
+  type: vmess
+  server: 172.111.36.253
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-1fa76f
+  type: vless
+  server: 156.229.167.109
+  port: 8443
+  tls: true
+  uuid: eb8c97f7-a154-4442-91b0-54c0d055ad0b
+  client-fingerprint: random
+  reality-opts:
+    public-key: 4g6gX0ueJap7pY_iTDx23h6bzo3KIOTcFzP1Uacn0QA
+    short-id: 4ad2e4e660550e43
+  servername: github.githubassets.com
+- name: FREE-US-au-793a62
+  type: vmess
+  server: 38.91.107.49
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-US-au-8938bc
+  type: vmess
+  server: 38.64.138.135
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-976386
+  type: vmess
+  server: 38.91.100.16
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-bbb934
+  type: ss
+  server: 66.163.125.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-US-au-804c8f
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  cipher: none
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-US-au-590392
+  type: vless
+  server: 159.89.87.21
+  port: 28190
+  tls: true
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+    short-id: ''
+  flow: xtls-rprx-vision
+  servername: aws.amazon.com
+- name: FREE-US-au-1023b4
+  type: vmess
+  server: 38.91.106.182
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-40836c
+  type: vmess
+  server: 38.91.106.159
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-9c92bc
+  type: vmess
+  server: 67.220.74.197
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-c52933
+  type: vmess
+  server: 66.163.125.51
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-CA-au-cf4b96
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+- name: FREE-US-au-775292
+  type: hysteria2
+  server: asb.arlozhang.qzz.io
+  port: 34473
+  password: d088405a-7e24-48c7-851d-5a4b48aa9e2e
+  sni: asb.arlozhang.qzz.io
+- name: FREE-US-au-bdbd71
+  type: vmess
+  server: 162.251.60.97
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-a28299
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-US-au-cea9fc
+  type: vmess
+  server: 142.202.48.87
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-a00499
+  type: vmess
+  server: 169.197.142.68
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-05fd0c
+  type: vmess
+  server: 67.220.74.250
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-2436fd
+  type: vmess
+  server: 38.91.107.84
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-505e3c
+  type: vmess
+  server: 38.128.66.249
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-US-au-d055cd
+  type: vless
+  server: 216.106.185.158
+  port: 443
+  tls: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: kuruish.org
+- name: FREE-US-au-59cc26
+  type: vmess
+  server: 66.163.125.149
   port: 1270
   cipher: auto
   tls: true
@@ -259,387 +686,6 @@ proxies:
     short-id: d5f348390b201e86
   flow: xtls-rprx-vision
   servername: www.cloudflare.com
-- name: FREE-US-au-5bff0e
-  type: ss
-  server: 38.91.107.19
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-0fb8f8
-  type: vmess
-  server: 172.111.36.137
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-1070ad
-  type: vmess
-  server: 172.111.36.123
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-15a3e9
-  type: vmess
-  server: 167.88.63.47
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-373f57
-  type: ss
-  server: 38.143.66.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-64584d
-  type: vmess
-  server: 38.22.17.251
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-faac5a
-  type: vmess
-  server: 167.88.63.99
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-4609bf
-  type: ss
-  server: 173.244.56.6
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: FREE-US-au-8cedb5
-  type: ss
-  server: 38.91.107.57
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-8938bc
-  type: vmess
-  server: 38.64.138.135
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-2b9d1e
-  type: vmess
-  server: 172.111.36.147
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-667874
-  type: vmess
-  server: 38.22.17.64
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-4ff8d9
-  type: vmess
-  server: 38.22.17.89
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-cb4694
-  type: ss
-  server: 107.155.57.11
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: FREE-CA-au-cf4b96
-  type: ss
-  server: 134.195.198.163
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
-- name: FREE-US-au-cea9fc
-  type: vmess
-  server: 142.202.48.87
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-e92a58
-  type: ss
-  server: 95.215.201.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-775292
-  type: hysteria2
-  server: asb.arlozhang.qzz.io
-  port: 34473
-  password: d088405a-7e24-48c7-851d-5a4b48aa9e2e
-  sni: asb.arlozhang.qzz.io
-- name: FREE-US-au-590392
-  type: vless
-  server: 159.89.87.21
-  port: 28190
-  tls: true
-  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
-    short-id: ''
-  flow: xtls-rprx-vision
-  servername: aws.amazon.com
-- name: FREE-US-au-94909e
-  type: ss
-  server: 162.251.62.31
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-bbb934
-  type: ss
-  server: 66.163.125.120
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-7e7aac
-  type: vmess
-  server: 172.111.36.253
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-c902ad
-  type: ss
-  server: 137.184.89.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 3
-  server: 107.172.18.132
-  port: 52080
-  type: vmess
-  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /3x
-  udp: true
-- name: FREE-US-au-a28299
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: FREE-US-au-804c8f
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  cipher: none
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: FREE-US-au-2f0060
-  type: ss
-  server: 15.204.246.107
-  port: 8888
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-- name: FREE-US-au-7f7e2c
-  type: vless
-  server: 18.144.176.31
-  port: 443
-  tls: true
-  uuid: 8251213a-d8d8-4386-990e-eb278943292d
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
-    short-id: 99d2b87fbd
-  flow: xtls-rprx-vision
-  servername: www.amd.com
-- name: FREE-US-au-c0500c
-  type: vmess
-  server: 67.220.95.49
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-976386
-  type: vmess
-  server: 38.91.100.16
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-464ff2
-  type: vless
-  server: 38.145.220.193
-  port: 443
-  tls: true
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-  client-fingerprint: random
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-- name: FREE-US-au-793a62
-  type: vmess
-  server: 38.91.107.49
-  port: 18000
-  cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: FREE-US-au-8fc6be
-  type: ss
-  server: 193.151.160.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-US-au-1023b4
-  type: vmess
-  server: 38.91.106.182
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-c52933
-  type: vmess
-  server: 66.163.125.51
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-2efb5b
-  type: vmess
-  server: 216.106.182.225
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-3787e5
-  type: vmess
-  server: 162.251.62.44
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-fd214b
-  type: vmess
-  server: 23.150.152.65
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-9c92bc
-  type: vmess
-  server: 67.220.74.197
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-11fc5e
-  type: vless
-  server: 199.7.140.201
-  port: 443
-  tls: true
-  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
-    short-id: ''
-  servername: www.cloudflare.com
-- name: FREE-US-au-6ecd69
-  type: vmess
-  server: 38.143.66.142
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-a00499
-  type: vmess
-  server: 169.197.142.68
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-CA-au-a401aa
-  type: vless
-  server: 66.163.113.197
-  port: 443
-  tls: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  servername: kuruish.org
-- name: FREE-CA-au-1f83d7
-  type: ss
-  server: 149.22.95.183
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: FREE-US-au-2436fd
-  type: vmess
-  server: 38.91.107.84
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-59cc26
-  type: vmess
-  server: 66.163.125.149
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
 - name: FREE-US-au-292110
   type: vmess
   server: 38.91.107.57
@@ -649,18 +695,37 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: US - zhuhai.uk 05
-  type: http
-  server: 138.199.35.211
-  port: 9002
-  username: 'null'
-  password: 'null'
+- name: FREE-IL-au-3aa6b3
+  type: vless
+  server: 185.95.231.156
+  port: 443
   tls: true
-  sni: 138.199.35.211
-  skip-cert-verify: true
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  flow: xtls-rprx-vision
+  servername: www.apple.com
 - name: FREE-US-au-81c97c
   type: vmess
   server: 67.220.74.188
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: US - zhuhai.uk
+  type: http
+  server: 47.90.206.169
+  port: 7615
+  tls: true
+  sni: 47.90.206.169
+  skip-cert-verify: true
+- name: FREE-US-au-3787e5
+  type: vmess
+  server: 162.251.62.44
   port: 1270
   cipher: auto
   tls: true
@@ -679,67 +744,54 @@ proxies:
     short-id: 0990d22f
   flow: xtls-rprx-vision
   servername: www.cloudflare.com
-- name: FREE-US-au-e8a110
-  type: vmess
-  server: 162.251.62.42
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: US - zhuhai.uk 03
-  type: http
-  server: 138.199.35.199
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: FREE-US-au-2a2679
-  type: vless
-  server: 15.204.97.214
-  port: 23576
-  tls: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-- name: FREE-CA-au-ada29c
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: FREE-US-au-d055cd
-  type: vless
-  server: 216.106.185.158
+- name: FREE-CA-au-1f83d7
+  type: ss
+  server: 149.22.95.183
   port: 443
-  tls: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  servername: kuruish.org
-- name: FREE-US-au-b2cb9b
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇺🇸 美国 | USA
+  server: 172.245.106.236
+  port: 52080
   type: vmess
-  server: 162.251.62.35
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
+- name: FREE-US-au-ef48d7
+  type: vmess
+  server: 38.91.107.188
   port: 1270
   cipher: auto
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: US - zhuhai.uk 04
-  type: http
-  server: 138.199.35.213
-  port: 9002
-  username: 'null'
-  password: 'null'
+- name: FREE-US-au-6ecd69
+  type: vmess
+  server: 38.143.66.142
+  port: 1270
+  cipher: auto
   tls: true
-  sni: 138.199.35.213
-  skip-cert-verify: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: US - zhuhai.uk 02
+  type: socks5
+  server: 23.230.200.176
+  port: 62000
+  username: u1f0cijj
+  password: ppyefe3k
 - name: FREE-US-au-5821c2
   type: vless
   server: 15.204.97.195
@@ -752,70 +804,6 @@ proxies:
     short-id: '01'
   flow: xtls-rprx-vision
   servername: fuck.rkn
-- name: FREE-US-au-05fd0c
-  type: vmess
-  server: 67.220.74.250
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-40836c
-  type: vmess
-  server: 38.91.106.159
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-US-au-60806e
-  type: vless
-  server: 15.204.97.198
-  port: 23576
-  tls: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-- name: FREE-DE-au-38aa75
-  type: vless
-  server: 169.40.42.231
-  port: 443
-  tls: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-- name: 🇺🇸 美国 | USA 7
-  server: 104.18.35.86
-  port: 2096
-  type: trojan
-  password: 123456
-  sni: 321dfbc6.uir-9i6.pages.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 321dfbc6.uir-9i6.pages.dev
-  udp: true
-- name: FREE-US-au-ef48d7
-  type: vmess
-  server: 38.91.107.188
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
 - name: FREE-US-au-a6d03f
   type: vless
   server: 15.204.97.219
@@ -828,6 +816,52 @@ proxies:
     short-id: '01'
   flow: xtls-rprx-vision
   servername: fuck.rkn
+- name: FREE-US-au-60806e
+  type: vless
+  server: 15.204.97.198
+  port: 23576
+  tls: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+- name: FREE-US-au-2a2679
+  type: vless
+  server: 15.204.97.214
+  port: 23576
+  tls: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+- name: 🇺🇸 美国 | USA 2
+  server: 107.172.18.132
+  port: 52080
+  type: vmess
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /3x
+  udp: true
+- name: FREE-CA-au-a401aa
+  type: vless
+  server: 66.163.113.197
+  port: 443
+  tls: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: kuruish.org
 - name: FREE-DE-au-1a45c8
   type: vless
   server: 169.40.42.74
@@ -840,102 +874,63 @@ proxies:
     short-id: c39cc7310a
   flow: xtls-rprx-vision
   servername: yahoo.com
-- name: FREE-US-au-1fa76f
-  type: vless
-  server: 156.229.167.109
-  port: 8443
-  tls: true
-  uuid: eb8c97f7-a154-4442-91b0-54c0d055ad0b
-  client-fingerprint: random
-  reality-opts:
-    public-key: 4g6gX0ueJap7pY_iTDx23h6bzo3KIOTcFzP1Uacn0QA
-    short-id: 4ad2e4e660550e43
-  servername: github.githubassets.com
-- name: FREE-DE-au-c9df1c
-  type: vless
-  server: 169.40.42.90
+- name: 🇺🇸 美国 | USA 5
+  server: avgobeat.org
   port: 443
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
   tls: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-- name: FREE-IL-au-3aa6b3
-  type: vless
-  server: 185.95.231.156
-  port: 443
-  tls: true
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-US-au-056165
-  type: vless
-  server: 45.144.112.55
-  port: 443
-  tls: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-- name: FREE-US-au-33e09a
+  alpn:
+  - ''
+  skip-cert-verify: true
+  servername: avgobeat.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+  udp: true
+- name: FREE-US-au-c902ad
   type: ss
-  server: 149.40.57.135
+  server: 137.184.89.151
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-GB-au-e9fd11
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: FREE-JP-au-61c45e
+  type: ss
+  server: 149.22.87.241
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: FREE-JP-au-fb66a7
+  type: ss
+  server: 8.216.6.223
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: FREE-JP-au-5720e0
+  type: ss
+  server: 8.216.9.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: FREE-JP-au-d4fc1b
+  type: ss
+  server: 8.216.8.185
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
 - name: FREE-JP-au-58fca1
   type: ss
   server: 8.209.249.190
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: FREE-JP-au-67e2f2
-  type: vless
-  server: 168.110.21.56
-  port: 18461
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
-- name: FREE-JP-au-bb83ca
+- name: FREE-JP-au-15b571
   type: ss
-  server: 8.216.14.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-JP-au-ef77a3
-  type: ss
-  server: 8.216.9.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-JP-au-863e0e
-  type: ss
-  server: 47.245.40.193
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-JP-au-4dfa95
-  type: ss
-  server: 8.216.17.52
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-JP-au-b02aab
-  type: ss
-  server: 8.216.15.30
+  server: 8.209.199.75
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -945,12 +940,18 @@ proxies:
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: FREE-JP-au-61c45e
+- name: FREE-JP-au-4dfa95
   type: ss
-  server: 149.22.87.241
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: FREE-JP-au-92a173
+  type: ss
+  server: 8.216.16.98
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
 - name: FREE-JP-au-08f2a5
   type: ss
   server: 8.216.9.42
@@ -975,21 +976,27 @@ proxies:
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
+- name: FREE-JP-au-e9ecc8
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: FREE-JP-au-ef77a3
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
 - name: FREE-JP-au-524de9
   type: ss
   server: 47.91.18.202
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: FREE-JP-au-d4fc1b
+- name: FREE-JP-au-8b835e
   type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-JP-au-2fc5a0
-  type: ss
-  server: 8.216.15.46
+  server: 8.211.129.80
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -999,63 +1006,45 @@ proxies:
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
+- name: FREE-JP-au-bb83ca
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
 - name: FREE-JP-au-ee04f4
   type: ss
   server: 8.216.3.160
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: FREE-JP-au-15b571
-  type: ss
-  server: 8.209.199.75
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-GB-au-a0ceb4
-  type: ss
-  server: 66.163.117.245
+- name: FREE-DE-au-973c49
+  type: vless
+  server: 169.40.42.35
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-- name: FREE-JP-au-bf67e2
-  type: ss
-  server: 8.216.9.151
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-JP-au-fc03bd
-  type: ss
-  server: 8.216.4.146
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇩🇪 德国 | DEU 4
-  server: avgobeat.org
-  port: 443
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
   tls: true
-  alpn:
-  - ''
-  skip-cert-verify: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-  udp: true
-- name: FREE-NL-au-a9a1f5
-  type: hysteria2
-  server: 62.212.79.76
-  port: 443
-  password: d3895603-3164-4003-b85c-70f171ab30b5
-  sni: 62-212-79-76.sslip.io
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+  servername: yahoo.com
 - name: FREE-JP-au-a95d2d
   type: ss
   server: 8.216.8.0
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: FREE-JP-au-863e0e
+  type: ss
+  server: 47.245.40.193
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: FREE-JP-au-bf67e2
+  type: ss
+  server: 8.216.9.151
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -1065,204 +1054,6 @@ proxies:
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: FREE-DE-au-76ce3f
-  type: vless
-  server: 169.40.42.163
-  port: 443
-  tls: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  client-fingerprint: ios
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-- name: US - zhuhai.uk
-  type: http
-  server: 47.90.206.169
-  port: 7615
-  tls: true
-  sni: 47.90.206.169
-  skip-cert-verify: true
-- name: FREE-GB-au-01f182
-  type: ss
-  server: 82.38.31.66
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: FREE-DE-au-2b8ebf
-  type: ss
-  server: 136.176.66.193
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-- name: FREE-US-au-3d6334
-  type: vless
-  server: 179.254.94.184
-  port: 443
-  tls: true
-  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
-    short-id: e6052385636f0700
-  flow: xtls-rprx-vision
-  servername: www.bing.com
-- name: FREE-GB-au-e68024
-  type: ss
-  server: 82.38.31.204
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FREE-SE-au-cf8d7c
-  type: hysteria2
-  server: 50.7.38.243
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: promo.betust.net
-- name: FREE-DE-au-32d75d
-  type: ss
-  server: 169.150.210.233
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: FREE-GB-au-9c22b6
-  type: ss
-  server: 82.38.31.186
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FREE-GB-au-a65c3d
-  type: ss
-  server: 82.38.31.215
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FREE-GB-au-6a70ca
-  type: ss
-  server: 82.38.31.200
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FREE-GB-au-5afa67
-  type: ss
-  server: 82.38.31.46
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: FREE-GB-au-9493f9
-  type: ss
-  server: 82.38.31.156
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: FREE-GB-au-76ee10
-  type: ss
-  server: 82.38.31.192
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FREE-GB-au-f250d5
-  type: ss
-  server: 82.38.31.194
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FREE-GB-au-7a7ae2
-  type: ss
-  server: 146.70.61.18
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: FREE-GB-au-6766c6
-  type: ss
-  server: 82.38.31.203
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FREE-GB-au-2086ea
-  type: ss
-  server: 82.38.31.213
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- type: ss
-  name: 🇩🇪_DE_德国_IPV4
-  server: 47.254.128.109
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  tls: false
-  skip-cert-verify: false
-- name: 🇬🇧25@exclavevpn
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.57
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: 🇮🇹 意大利 | ITA 7
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: FREE-GB-au-435234
-  type: ss
-  server: 82.38.31.157
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: '🇬🇧 英国 | GBR #1'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.190
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: 🇮🇹 意大利 | ITA 11
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: FREE-GB-au-521c7f
-  type: ss
-  server: 82.38.31.193
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FREE-GB-au-aa8661
-  type: ss
-  server: 82.38.31.62
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇮🇹 意大利 | ITA 10
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 2
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: FREE-DE-au-185588
-  type: ss
-  server: 8.209.115.219
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: FREE-DE-au-359901
   type: vless
   server: 169.40.42.168
@@ -1275,157 +1066,19 @@ proxies:
     short-id: c39cc7310a
   flow: xtls-rprx-vision
   servername: yahoo.com
-- name: FREE-AE-au-cf049b
+- name: 🇺🇸 美国 | USA 7
+  server: 153.52.144.31
+  port: 443
   type: hysteria2
-  server: 128.254.186.38
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-- name: FREE-GB-au-443e68
-  type: ss
-  server: 82.38.31.217
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇮🇹 意大利 | ITA 4
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 6
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: FREE-FR-au-bc9daf
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 | ITA 8
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '🇬🇧 英国 | GBR #3'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
+  password: 00e78e31-8898-4bb9-a772-98338e9721c5
+  auth: 00e78e31-8898-4bb9-a772-98338e9721c5
+  sni: netherlands.b240i4.apruxdomain.site
   skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: FREE-US-au-c8efdc
-  type: ss
-  server: 84.20.27.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 | ITA 9
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 | USA 5
-  server: 188.114.98.0
-  port: 443
+- name: FREE-GB-au-e9fd11
   type: vless
-  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: wnl.bootless.ru
-  client-fingerprint: unsafe
-  network: xhttp
-  xhttp-opts:
-    path: /api/v2/stream
-    host: wnl.bootless.ru
-    mode: auto
-  udp: true
-- name: 🇮🇹 意大利 | ITA 3
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: FREE-JP-au-e9ecc8
-  type: ss
-  server: 47.74.18.249
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-JP-au-1410c6
-  type: ss
-  server: 8.216.18.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-JP-au-be3ff5
-  type: ss
-  server: 8.216.17.19
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-JP-au-8b835e
-  type: ss
-  server: 8.211.129.80
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-US-au-635dad
-  type: ss
-  server: 149.40.57.133
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-JP-au-92a173
-  type: ss
-  server: 8.216.16.98
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-GB-au-c79f5b
-  type: ss
-  server: 18.171.166.6
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: FREE-JP-au-fb66a7
-  type: ss
-  server: 8.216.6.223
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-US-au-2bfb72
-  type: vless
-  server: 162.35.173.194
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: 449f801b009f33f4
-  flow: xtls-rprx-vision
-  servername: e293c7t.us3.h1clayd.click
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - name: FREE-DE-au-aa84c9
   type: vless
   server: 169.40.42.202
@@ -1438,9 +1091,15 @@ proxies:
     short-id: c39cc7310a
   flow: xtls-rprx-vision
   servername: yahoo.com
-- name: FREE-SG-au-06c433
+- name: FREE-NL-au-a9a1f5
+  type: hysteria2
+  server: 62.212.79.76
+  port: 443
+  password: d3895603-3164-4003-b85c-70f171ab30b5
+  sni: 62-212-79-76.sslip.io
+- name: FREE-DE-au-32d75d
   type: ss
-  server: 68.183.227.236
+  server: 169.150.210.233
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
@@ -1456,61 +1115,263 @@ proxies:
     short-id: c39cc7310a
   flow: xtls-rprx-vision
   servername: yahoo.com
-- cipher: aes-256-gcm
-  name: '🇷🇺 俄罗斯 | RUS #2'
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-  port: 18443
-  server: 194.87.69.12
+- name: FREE-GB-au-7a7ae2
   type: ss
-  udp: true
-- name: FREE-NL-au-a29519
-  type: vless
-  server: 51.158.206.29
-  port: 23576
-  tls: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-- name: FREE-CA-au-1b31a7
+  server: 146.70.61.18
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: FREE-SE-au-cf8d7c
+  type: hysteria2
+  server: 50.7.38.243
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  sni: promo.betust.net
+- name: FREE-DE-au-2b8ebf
   type: ss
-  server: 15.235.40.223
-  port: 8443
+  server: 136.176.66.193
+  port: 443
   cipher: chacha20-ietf-poly1305
-  password: OL1i2qOJ7csOaaxjYMX_6A
-- name: FREE-US-au-a9f19c
+  password: SWBJ2eOCrLJkAAA
+- name: FREE-GB-au-a65c3d
+  type: ss
+  server: 82.38.31.215
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: FREE-GB-au-6d963d
+  type: ss
+  server: 82.38.31.220
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: FREE-GB-au-6a70ca
+  type: ss
+  server: 82.38.31.200
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: FREE-GB-au-5afa67
+  type: ss
+  server: 82.38.31.46
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: FREE-GB-au-01f182
+  type: ss
+  server: 82.38.31.66
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: FREE-AE-au-85f894
+  type: hysteria2
+  server: 128.254.186.163
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+- name: FREE-DE-au-09ce5a
   type: vless
-  server: 104.164.82.74
+  server: 169.40.42.229
   port: 443
   tls: true
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  client-fingerprint: chrome
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  client-fingerprint: firefox
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
   flow: xtls-rprx-vision
-  servername: mother-earth.fyi
+  servername: yahoo.com
+- name: FREE-US-au-c8efdc
+  type: ss
+  server: 84.20.27.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FREE-GB-au-9493f9
+  type: ss
+  server: 82.38.31.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇮🇹 意大利 | ITA 8
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: FREE-GB-au-aa8661
+  type: ss
+  server: 82.38.31.62
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: FREE-GB-au-76ee10
+  type: ss
+  server: 82.38.31.192
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: FREE-GB-au-2086ea
+  type: ss
+  server: 82.38.31.213
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+  udp: true
+- name: 🇮🇹 意大利 | ITA
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: FREE-GB-au-443e68
+  type: ss
+  server: 82.38.31.217
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇮🇹 意大利 | ITA 6
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: FREE-GB-au-435234
+  type: ss
+  server: 82.38.31.157
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: FREE-IT-au-f48d3f
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 | ITA 3
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: FREE-GB-au-f250d5
+  type: ss
+  server: 82.38.31.194
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇮🇹 意大利 | ITA 5
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA 7
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #9'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+  udp: true
+- name: FREE-JP-au-2fc5a0
+  type: ss
+  server: 8.216.15.46
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇮🇹 意大利 | ITA 2
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: FREE-US-au-6eb27e
+  type: vmess
+  server: 38.128.66.241
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: '🇬🇧 英国 | GBR #1'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.190
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: FREE-AE-au-cf049b
+  type: hysteria2
+  server: 128.254.186.38
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+- name: FREE-GB-au-950836
+  type: ss
+  server: 82.38.31.205
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧25@exclavevpn
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.57
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: FREE-JP-au-be3ff5
+  type: ss
+  server: 8.216.17.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: FREE-JP-au-1410c6
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: FREE-DE-au-76ce3f
+  type: vless
+  server: 169.40.42.163
+  port: 443
+  tls: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  client-fingerprint: ios
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+  servername: yahoo.com
 - name: FREE-SG-au-510ea4
   type: ss
   server: 149.88.107.47
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-NL-au-b7d55b
-  type: vless
-  server: 51.158.206.12
-  port: 23576
-  tls: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  client-fingerprint: random
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: ''
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
 - name: FREE-JP-au-8090ec
   type: vless
   server: 158.101.151.157
@@ -1530,44 +1391,58 @@ proxies:
   tls: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   servername: kuruish.org
-- name: FREE-NL-au-625199
-  type: vmess
-  server: 188.166.81.135
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: 🇳🇱 荷兰 | NLD 5
-  server: 37.16.74.45
-  port: 8443
-  type: vless
-  uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
-  tls: true
-  reality-opts:
-    public-key: dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E
-    short-id: 1940e849
-  servername: www.marktplaats.nl
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/v6/media/22154fc8/
-    host: www.marktplaats.nl
-    mode: auto
+- cipher: aes-256-gcm
+  name: '🇷🇺 俄罗斯 | RUS #2'
+  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
+  port: 18443
+  server: 194.87.69.12
+  type: ss
   udp: true
-- name: FREE-NL-au-795f1f
+- name: FREE-SG-au-06c433
+  type: ss
+  server: 68.183.227.236
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇩🇪 德国 | DEU
+  server: 47.254.143.169
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: FREE-SG-au-a1c4d8
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-US-au-a9f19c
   type: vless
-  server: 51.158.206.26
-  port: 23576
+  server: 104.164.82.74
+  port: 443
   tls: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  client-fingerprint: firefox
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  client-fingerprint: chrome
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
     short-id: ''
   flow: xtls-rprx-vision
-  servername: fuck.rkn
+  servername: mother-earth.fyi
+- name: 🇸🇬 新加坡 | SGP
+  server: 56.10.84.169
+  port: 8443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+- name: FREE-SG-au-0a48cb
+  type: ss
+  server: 149.88.106.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: FREE-NL-au-2cd62b
   type: vless
   server: 51.158.206.34
@@ -1580,33 +1455,51 @@ proxies:
     short-id: ''
   flow: xtls-rprx-vision
   servername: fuck.rkn
-- name: FREE-SG-au-0a48cb
-  type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FREE-AT-au-3edf76
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-- name: FREE-NL-au-3f9937
+- name: FREE-NL-au-86b8de
   type: vless
-  server: 213.183.61.3
-  port: 443
+  server: 51.158.206.19
+  port: 23576
   tls: true
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-  client-fingerprint: edge
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  client-fingerprint: random
   reality-opts:
-    public-key: fRlMN6pm9Lh15w9jRZAmTWlScyx2bzTDu00D8UFKUio
-    short-id: ba4f3f60
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
   flow: xtls-rprx-vision
-  servername: addons.mozilla.org
-- name: FREE-GB-au-a995ed
+  servername: fuck.rkn
+- name: FREE-NL-au-795f1f
+  type: vless
+  server: 51.158.206.26
+  port: 23576
+  tls: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+- name: FREE-JP-au-b02aab
+  type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: FREE-NL-au-b7d55b
+  type: vless
+  server: 51.158.206.12
+  port: 23576
+  tls: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  client-fingerprint: random
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+- name: FREE-NL-au-625199
   type: vmess
-  server: 149.7.16.228
+  server: 188.166.81.135
   port: 1270
   cipher: auto
   tls: true
@@ -1632,6 +1525,68 @@ proxies:
     short-id: a6040129ad7f4b74
   flow: xtls-rprx-vision
   servername: www.apple.com
+- name: FREE-DE-au-185588
+  type: ss
+  server: 8.209.115.219
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: FREE-DE-au-8d539f
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-KR-au-97644b
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  cipher: auto
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+- name: FREE-NL-au-a29519
+  type: vless
+  server: 51.158.206.29
+  port: 23576
+  tls: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+- name: FREE-NL-au-3f9937
+  type: vless
+  server: 213.183.61.3
+  port: 443
+  tls: true
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  client-fingerprint: edge
+  reality-opts:
+    public-key: fRlMN6pm9Lh15w9jRZAmTWlScyx2bzTDu00D8UFKUio
+    short-id: ba4f3f60
+  flow: xtls-rprx-vision
+  servername: addons.mozilla.org
+- name: FREE-FR-au-0f72c7
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-DE-au-3c29c5
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  tls: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: kuruish.org
 - name: FREE-US-au-b47ce0
   type: vless
   server: 201.58.190.223
@@ -1644,22 +1599,6 @@ proxies:
     short-id: 2e3656d5425ca623
   flow: xtls-rprx-vision
   servername: lesson7.schoolpizorbz.xyz
-- name: 🇩🇪 德国 | DEU 10
-  server: 31.77.9.90
-  port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  tls: true
-  reality-opts:
-    public-key: jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk
-    short-id: d115b28714b7f1c6
-  servername: lesson134.schoolpizorbz.xyz
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /01bd7d73e1
-    host: lesson134.schoolpizorbz.xyz
-  udp: true
 - name: FREE-DE-au-694a4d
   type: vmess
   server: 193.108.119.87
@@ -1669,18 +1608,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-FR-au-0f72c7
+- name: FREE-GB-au-a995ed
   type: vmess
-  server: 46.105.222.156
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-FR-au-2ffa11
-  type: vmess
-  server: 91.134.35.72
+  server: 149.7.16.228
   port: 1270
   cipher: auto
   tls: true
@@ -1696,18 +1626,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-NL-au-bf437e
-  type: vless
-  server: 48.102.202.183
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Dtr_Vep-C3_LsBDGgwZ9sfBfpWcUp_SwMB_fnya5IDo
-    short-id: 5167e6149ceb3334
-  flow: xtls-rprx-vision
-  servername: lesson178.schoolpizorbz.xyz
 - name: FREE-FR-au-52e370
   type: vmess
   server: 46.105.222.157
@@ -1717,33 +1635,29 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-GB-au-950836
-  type: ss
-  server: 82.38.31.205
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: FREE-DE-au-8d539f
+- name: FREE-FR-au-2ffa11
   type: vmess
-  server: 193.108.117.61
+  server: 91.134.35.72
   port: 1270
   cipher: auto
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-PL-au-867daf
+- name: FREE-GB-au-9c22b6
+  type: ss
+  server: 82.38.31.186
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: FREE-SC-au-7c32f5
   type: vless
-  server: 177.202.76.30
-  port: 443
+  server: 196.240.125.254
+  port: 8443
   tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
-    short-id: d52f9a703c9bf2d9
+  uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
   flow: xtls-rprx-vision
-  servername: lesson14.schoolpizorbz.xyz
+  servername: api-v1-6b0d1235.vmagnum.win
 - name: FREE-DE-au-6a59a1
   type: vmess
   server: 185.177.229.95
@@ -1753,452 +1667,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-KR-au-97644b
-  type: vmess
-  server: 140.238.2.250
-  port: 443
-  cipher: auto
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-  alterId: 0
-- name: FREE-SC-au-7c32f5
-  type: vless
-  server: 196.240.125.254
-  port: 8443
-  tls: true
-  uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
-  flow: xtls-rprx-vision
-  servername: api-v1-6b0d1235.vmagnum.win
-- name: FREE-SC-au-7ea2d9
-  type: vless
-  server: 196.240.125.245
-  port: 8443
-  tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  servername: api-v1-6b09ce88.vmagnum.win
-- name: FREE-HK-au-30d16a
-  type: hysteria2
-  server: quick.634570.xyz
-  port: 34567
-  password: alvin9999.com
-  sni: quick.634570.xyz
-- name: 🇩🇪 德国 | DEU 8
-  server: 152.53.182.222
-  port: 8443
-  type: vless
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  servername: www.github.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇷🇺 俄罗斯 | RUS 2
-  server: 201.24.116.192
-  port: 443
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  tls: true
-  servername: vps3.nemnogogo.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  udp: true
-- name: FREE-PL-au-9bc5dd
-  type: vless
-  server: 45.194.66.177
-  port: 443
-  tls: true
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  servername: 31tawwo0.virtual-network.lol
-- name: FREE-FR-au-b080a3
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-AE-au-687641
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  tls: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  flow: xtls-rprx-vision
-  servername: glyphs.larchstatic.com
-- name: 🇮🇹 意大利 | ITA 5
-  server: 217.60.57.76
-  port: 8443
-  type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇷🇺 俄罗斯 | RUS 3
-  server: 201.34.129.176
-  port: 8443
-  type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  tls: true
-  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-  udp: true
-- name: FREE-ES-au-0ef2b0
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  tls: true
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-    short-id: 385366c80310403d
-  servername: www.apple.com
-- name: US - zhuhai.uk 02
-  type: socks5
-  server: 23.230.200.176
-  port: 62000
-  username: u1f0cijj
-  password: ppyefe3k
-- name: FREE-DE-au-3c29c5
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  tls: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  servername: kuruish.org
-- name: FREE-FR-au-2679f7
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-PL-au-c445c1
-  type: vless
-  server: 201.58.178.197
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
-    short-id: 0df067145606c0b0
-  flow: xtls-rprx-vision
-  servername: lesson4.schoolpizorbz.xyz
-- name: IE_speednode_0010
-  port: 443
-  server: 18.200.158.139
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FREE-PL-au-5bc558
-  type: vless
-  server: 201.58.178.236
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: d14566fcec627162
-  flow: xtls-rprx-vision
-  servername: lesson1.schoolpizorbz.xyz
-- name: FREE-PL-au-7b3617
-  type: vless
-  server: 201.58.178.207
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: random
-  reality-opts:
-    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
-    short-id: fd417540c0fab072
-  flow: xtls-rprx-vision
-  servername: lesson2.schoolpizorbz.xyz
-- name: IE_speednode_0009
-  port: 443
-  server: 34.249.214.108
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FREE-US-au-95105f
-  type: vless
-  server: 148.135.86.162
-  port: 10000
-  tls: true
-  uuid: 327b1113-049e-4256-8d72-8815643dbb65
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
-    short-id: a1b2c3d4
-  flow: xtls-rprx-vision
-  servername: addons.mozilla.org
-- name: FREE-DE-au-a3e45f
-  type: vless
-  server: 82.118.19.153
-  port: 443
-  tls: true
-  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
-  client-fingerprint: random
-  reality-opts:
-    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
-    short-id: 670ed9f350bd8ee0
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-- name: FREE-CH-au-96688a
-  type: vless
-  server: 45.143.200.238
-  port: 443
-  tls: true
-  uuid: 9210aa8d-dd42-41c3-b7ca-e03828bd1760
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
-    short-id: 6ba85179
-  flow: xtls-rprx-vision
-  servername: izhevsk.autorazbor.org
-- name: FREE-PL-au-345f91
-  type: vless
-  server: 48.102.174.147
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: random
-  reality-opts:
-    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
-    short-id: 4e1a1a1c3d18869e
-  flow: xtls-rprx-vision
-  servername: lesson15.schoolpizorbz.xyz
-- grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🇷🇺RU_1|946KB/s
-  network: grpc
-  port: 443
-  server: vps3.nemnogogo.com
-  servername: vps3.nemnogogo.com
-  skip-cert-verify: true
-  sni: vps3.nemnogogo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: FREE-FI-au-478f6f
-  type: vless
-  server: 201.58.176.19
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  flow: xtls-rprx-vision
-  servername: lesson9.schoolpizorbz.xyz
-- name: 🇨🇭 瑞士 | CHE
-  server: 45.143.200.238
-  port: 443
-  type: vless
-  uuid: 9210aa8d-dd42-41c3-b7ca-e03828bd1760
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
-    short-id: 6ba85179
-  servername: izhevsk.autorazbor.org
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: FREE-FI-au-b37d21
-  type: vless
-  server: 48.102.201.124
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: edge
-  reality-opts:
-    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
-    short-id: a16c828fc2b70207
-  flow: xtls-rprx-vision
-  servername: lesson11.schoolpizorbz.xyz
-- name: FREE-DE-au-84a51e
-  type: vless
-  server: 91.107.185.86
-  port: 16893
-  tls: true
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-  client-fingerprint: random
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  servername: play.google.com
-- name: FREE-FI-au-fef325
-  type: vless
-  server: 83.143.112.79
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: safari
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  flow: xtls-rprx-vision
-  servername: lesson10.schoolpizorbz.xyz
-- name: FREE-CY-au-50ca07
-  type: ss
-  server: 45.15.186.205
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: eOlRboL0o1-Mo49aYyAImalRXrTgO5au
-- name: FR_speednode_0008
-  port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FREE-BR-au-4fad62
-  type: vless
-  server: 172.233.27.145
-  port: 64552
-  tls: true
-  uuid: 504b7143-71e0-4cf0-909b-5ff271bd03d6
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-- name: EE - zhuhai.uk 01
-  type: vless
-  server: 31.58.212.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇪🇪EE_1|1.3MB/s
-  port: 8443
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  server: 31.58.212.76
-  servername: frames.larchstatic.com
-  skip-cert-verify: true
-  sni: frames.larchstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- name: FREE-FI-au-268734
-  type: vless
-  server: 31.76.21.252
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
-    short-id: 190004e1840538bf
-  flow: xtls-rprx-vision
-  servername: lesson5.schoolpizorbz.xyz
-- name: FREE-SG-au-8dae64
-  type: vmess
-  server: ww11.levikogjgfdd.ir
-  port: 18000
-  cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: FREE-DE-au-7c86b3
-  type: vless
-  server: 177.3.221.248
-  port: 443
-  tls: true
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  flow: xtls-rprx-vision
-  servername: tradingview.com
-- name: FREE-SE-au-f47a1a
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: 🇨🇭 瑞士 | CHE 2
-  server: izhevsk.autorazbor.org
-  port: 443
-  type: vless
-  uuid: 9210aa8d-dd42-41c3-b7ca-e03828bd1760
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
-    short-id: 6ba85179
-  servername: izhevsk.autorazbor.org
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇧🇷 巴西 | BRA
-  server: platform109.golnamakcert.top
-  port: 80
-  type: vless
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  tls: false
-  network: ws
-  ws-opts:
-    path: /platform109
-    headers:
-      Host: platform109.halalkhor.info
-  udp: true
-- name: FREE-SC-au-483743
-  type: vless
-  server: 196.240.125.12
-  port: 8443
-  tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  servername: api-v2-6b09ce88.vmagnum.win
 - type: vmess
   name: 🇺🇸_US_美国_IPV4 (5)
   server: 104.18.42.163
@@ -2215,87 +1683,390 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: FREE-HK-au-74daa7
+- name: FREE-NL-au-bf437e
   type: vless
-  server: 210.0.244.192
+  server: 48.102.202.183
   port: 443
   tls: true
-  uuid: e94942af-e33f-4b1b-8b36-c1a8518d71c3
-  client-fingerprint: random
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: firefox
   reality-opts:
-    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
-    short-id: d9f3337cac6cfb
-  servername: cloudflare.com
-- name: FREE-JP-au-5720e0
+    public-key: Dtr_Vep-C3_LsBDGgwZ9sfBfpWcUp_SwMB_fnya5IDo
+    short-id: 5167e6149ceb3334
+  flow: xtls-rprx-vision
+  servername: lesson178.schoolpizorbz.xyz
+- name: 🇩🇪 德国 | DEU 3
+  server: 47.254.149.88
+  port: 443
   type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: FREE-HK-au-bf2a5c
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: FREE-NL-au-020bce
+  type: ss
+  server: 193.29.139.147
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: FREE-NL-au-90722d
   type: vless
-  server: 210.0.244.192
+  server: 31.77.13.2
   port: 443
   tls: true
-  uuid: bce79198-02ad-498a-82a1-cbf913a70bf3
-  client-fingerprint: random
-  reality-opts:
-    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
-    short-id: d9f3337cac6cfb
-  servername: cloudflare.com
-- name: FREE-NL-au-168be0
-  type: vless
-  server: free-amsterdam-node-1.cloudwidecdn.com
-  port: 443
-  tls: true
-  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   client-fingerprint: chrome
   reality-opts:
-    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
-    short-id: 1d86d17709852910
+    public-key: I935dNNphFajETA83ynOilN61A0RRgzoZFF-6pZSu3Q
+    short-id: afd0d3b703f1ed70
   flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FR_speednode_0007
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FREE-AT-au-4963da
+  servername: lesson67.schoolpizorbz.xyz
+- name: FREE-SG-au-8dae64
   type: vmess
-  server: 154.47.19.225
-  port: 1270
+  server: ww11.levikogjgfdd.ir
+  port: 18000
   cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 | DEU 9
-  server: 72.56.238.135
+- name: FREE-ES-au-0ef2b0
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  tls: true
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+    short-id: 385366c80310403d
+  servername: www.apple.com
+- name: 🇩🇪 德国 | DEU 14
+  server: 196.240.4.19
   port: 443
   type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  uuid: ef99acd0-1bef-4d4a-a79d-d0431a3e32f6
   tls: true
-  alpn:
-  - h2
-  servername: cobblestone.merlano.monster
+  servername: ef99acd0.ferrin.uk
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /
+    mode: auto
+  udp: true
+- name: 🇷🇺 俄罗斯 | RUS 3
+  server: 201.51.12.98
+  port: 443
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  servername: vps3.nemnogogo.com
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-mode: gun
-    grpc-service-name: glush.de5.v1
+    grpc-service-name: mobile.api.Event
   udp: true
-- name: FREE-SE-au-38048c
+- name: '🇬🇧 英国 | GBR #3'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: 🇷🇺 俄罗斯 | RUS 7
+  server: 201.24.116.192
+  port: 443
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: mobile.api.Event
+  udp: true
+- name: 🇷🇺 俄罗斯 | RUS 2
+  server: 201.34.129.176
+  port: 443
+  type: vless
+  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+  tls: true
+  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
+  udp: true
+- name: FREE-DE-au-7c86b3
+  type: vless
+  server: 177.3.221.248
+  port: 443
+  tls: true
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  flow: xtls-rprx-vision
+  servername: tradingview.com
+- name: FREE-GB-au-a0ceb4
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: FREE-PL-au-9bc5dd
+  type: vless
+  server: 45.194.66.177
+  port: 443
+  tls: true
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  servername: 31tawwo0.virtual-network.lol
+- name: FREE-DE-au-84a51e
+  type: vless
+  server: 91.107.185.86
+  port: 16893
+  tls: true
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  client-fingerprint: random
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  servername: play.google.com
+- name: FREE-DE-au-154d31
+  type: vless
+  server: 83.243.86.189
+  port: 443
+  tls: true
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+    short-id: 3d6eb45b18abfd6a
+  servername: www.tradingview.com
+- name: 🇮🇹 意大利 | ITA 4
+  server: 217.60.57.76
+  port: 8443
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  servername: glyphs.larchstatic.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: IE_speednode_0010
+  port: 443
+  server: 18.200.158.139
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FREE-AE-au-687641
+  type: vless
+  server: 217.60.57.76
+  port: 8443
+  tls: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  flow: xtls-rprx-vision
+  servername: glyphs.larchstatic.com
+- name: FREE-US-au-635dad
+  type: ss
+  server: 149.40.57.133
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: IE_speednode_0009
+  port: 443
+  server: 34.249.214.108
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FREE-SC-au-b0a7de
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  tls: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  servername: api-v1-6b09ce88.vmagnum.win
+- name: FREE-PL-au-867daf
+  type: vless
+  server: 177.202.76.30
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: d52f9a703c9bf2d9
+  flow: xtls-rprx-vision
+  servername: lesson14.schoolpizorbz.xyz
+- name: FREE-FR-au-b080a3
   type: vmess
-  server: 62.93.166.184
+  server: 23.162.152.127
   port: 1270
   cipher: auto
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
+- name: FREE-FR-au-2679f7
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SC-au-483743
+  type: vless
+  server: 196.240.125.12
+  port: 8443
+  tls: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  servername: api-v2-6b09ce88.vmagnum.win
+- name: FREE-PL-au-5bc558
+  type: vless
+  server: 201.58.178.236
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: d14566fcec627162
+  flow: xtls-rprx-vision
+  servername: lesson1.schoolpizorbz.xyz
+- name: FREE-SC-au-7ea2d9
+  type: vless
+  server: 196.240.125.245
+  port: 8443
+  tls: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  servername: api-v1-6b09ce88.vmagnum.win
+- name: FREE-PL-au-7b3617
+  type: vless
+  server: 201.58.178.207
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: random
+  reality-opts:
+    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
+    short-id: fd417540c0fab072
+  flow: xtls-rprx-vision
+  servername: lesson2.schoolpizorbz.xyz
+- name: FREE-BR-au-4fad62
+  type: vless
+  server: 172.233.27.145
+  port: 64552
+  tls: true
+  uuid: 504b7143-71e0-4cf0-909b-5ff271bd03d6
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
 - name: 🇳🇱 荷兰 | NLD 3
+  server: 37.16.74.45
+  port: 8443
+  type: vless
+  uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+  tls: true
+  reality-opts:
+    public-key: dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E
+    short-id: 1940e849
+  servername: www.marktplaats.nl
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v6/media/22154fc8/
+    host: www.marktplaats.nl
+    mode: auto
+  udp: true
+- name: FREE-PL-au-345f91
+  type: vless
+  server: 48.102.174.147
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: random
+  reality-opts:
+    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
+    short-id: 4e1a1a1c3d18869e
+  flow: xtls-rprx-vision
+  servername: lesson15.schoolpizorbz.xyz
+- name: FREE-PL-au-c445c1
+  type: vless
+  server: 201.58.178.197
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
+    short-id: 0df067145606c0b0
+  flow: xtls-rprx-vision
+  servername: lesson4.schoolpizorbz.xyz
+- name: 🇷🇺 俄罗斯 | RUS 5
+  server: vps3.nemnogogo.com
+  port: 443
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: mobile.api.Event
+  udp: true
+- name: FREE-CH-au-96688a
+  type: vless
+  server: 45.143.200.238
+  port: 443
+  tls: true
+  uuid: 9210aa8d-dd42-41c3-b7ca-e03828bd1760
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
+    short-id: 6ba85179
+  flow: xtls-rprx-vision
+  servername: izhevsk.autorazbor.org
+- name: FREE-DE-au-a3e45f
+  type: vless
+  server: 82.118.19.153
+  port: 443
+  tls: true
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  client-fingerprint: random
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+- name: FREE-GB-au-521c7f
+  type: ss
+  server: 82.38.31.193
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 | NLD 8
   server: nl.alpheratzz.org
   port: 8443
   type: vless
@@ -2308,140 +2079,122 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: FREE-RU-au-0c6da6
+- name: 🇩🇪 德国 | DEU 17
+  server: 170.168.4.7
+  port: 8890
   type: vless
-  server: 136.148.83.69
-  port: 443
+  uuid: cd7c637f-372f-4c39-a8e4-958a4e400e38
   tls: true
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: FREE-NL-au-9cacfe
-  type: vless
-  server: 86.54.28.75
-  port: 443
-  tls: true
-  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
-    short-id: 1d86d17709852910
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: NL_speednode_0018
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇷🇺 俄罗斯 | RUS
-  server: 45.80.69.225
-  port: 443
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  alpn:
-  - h2
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  client-fingerprint: edge
+  encryption: mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA
+  servername: yy5x5n9c0v.fl.rpc.instacheck.top
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-mode: gun
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+    grpc-service-name: media.playback.v1.SessionGateway
   udp: true
-- name: NL_speednode_0022
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0015
-  password: 'null'
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: FREE-US-au-e92624
-  type: ss
-  server: 138.199.42.68
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: FREE-SG-au-720dee
+- name: FREE-SE-au-38048c
   type: vmess
-  server: 149.88.107.51
+  server: 62.93.166.184
   port: 1270
   cipher: auto
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: AL - zhuhai.uk
-  type: http
-  server: 91.92.250.33
+- type: ss
+  name: 🇩🇪_DE_德国_IPV4
+  server: 47.254.128.109
   port: 443
-  username: 'null'
-  password: 'null'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  tls: false
+  skip-cert-verify: false
+- name: FREE-US-au-0d21a8
+  type: vless
+  server: latvia-1.shared-download.vip
+  port: 443
   tls: true
-  skip-cert-verify: true
+  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
+    short-id: 6ba85179e30d4fc2
+  flow: xtls-rprx-vision
+  servername: latvia-1.shared-download.vip
+- name: 🇳🇱 荷兰 | NLD 5
+  server: 185.134.203.106
+  port: 443
+  type: vless
+  uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
 - name: FREE-DE-au-9ec0df
   type: ss
   server: 8.209.80.18
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: FREE-TW-au-f27b37
+- name: FREE-HK-au-74daa7
   type: vless
-  server: 85.237.207.221
+  server: 210.0.244.192
   port: 443
   tls: true
-  uuid: b59bcb5b-5150-4c6b-9227-681886197014
+  uuid: e94942af-e33f-4b1b-8b36-c1a8518d71c3
   client-fingerprint: random
   reality-opts:
-    public-key: lJz7AGWUC-ZTEIJaU5y1GRrROWJ9J_VzQRyrYPmOygs
-    short-id: fd2fa5e06670120b
-  flow: xtls-rprx-vision
-  servername: dl.google.com
-- name: NL_speednode_0016
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+    short-id: d9f3337cac6cfb
+  servername: cloudflare.com
+- name: FREE-AT-au-4963da
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  cipher: auto
   tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: DE - zhuhai.uk 02
-  type: http
-  server: 158.173.154.5
-  port: 9002
-  username: 'null'
-  password: 'null'
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-BR-au-7046ce
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  cipher: auto
   tls: true
-  sni: 158.173.154.5
-  skip-cert-verify: true
-- name: FREE-BG-au-fc20fb
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-SE-au-f47a1a
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: FREE-FI-au-b37d21
   type: vless
-  server: 195.123.226.21
+  server: 48.102.201.124
   port: 443
   tls: true
-  uuid: 6589c320-db68-43cd-a273-b46299bab355
-  client-fingerprint: random
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: edge
   reality-opts:
-    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
-    short-id: 77bb0d07bddbc832
+    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
+    short-id: a16c828fc2b70207
   flow: xtls-rprx-vision
-  servername: gateway.icloud.com
-- name: NL_speednode_0020
-  password: None
-  port: 9002
-  server: 84.17.47.123
+  servername: lesson11.schoolpizorbz.xyz
+- name: FR_speednode_0008
+  port: 19362
+  server: 51.159.225.197
   skip-cert-verify: true
   tls: true
   type: http
@@ -2458,14 +2211,74 @@ proxies:
     short-id: ef1d3554c652a436
   flow: xtls-rprx-vision
   servername: vkvd754.okcdn.ru
-- name: DE_speednode_0004
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
+- name: 🇨🇿 捷克 | CZE
+  server: 144.31.174.2
+  port: 2083
+  type: vless
+  uuid: e0416caa-dc0b-4a92-adc2-7bf8ad2e6ee9
   tls: true
-  type: http
+  servername: onecloudstream.com
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless-ws
   udp: true
-- name: 🇩🇪 德国 | DEU 12
+- name: 🇨🇿 捷克 | CZE 2
+  server: 144.31.174.2
+  port: 2083
+  type: vless
+  uuid: b731fc0d-e9b4-4c37-afb5-6e8d26279216
+  tls: true
+  servername: onecloudstream.com
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless-ws
+  udp: true
+- name: 🇷🇺 俄罗斯 | RUS 4
+  server: leviko-ru0640.shopingggg.ir
+  port: 443
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: mobile.api.Event
+  udp: true
+- name: FREE-RU-au-0833ba
+  type: hysteria2
+  server: 136.148.83.69
+  port: 443
+  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
+  sni: szqbx-ru-77dc.my-fade.cloud
+- name: 🇧🇷 巴西 | BRA
+  server: platform109.golnamakcert.top
+  port: 80
+  type: vless
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  tls: false
+  network: ws
+  ws-opts:
+    path: /platform109
+    headers:
+      Host: platform109.halalkhor.info
+  udp: true
+- name: FREE-FI-au-478f6f
+  type: vless
+  server: 201.58.176.19
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: 06df4d3e93672c24
+  flow: xtls-rprx-vision
+  servername: lesson9.schoolpizorbz.xyz
+- name: 🇩🇪 德国 | DEU 2
   server: 144.31.236.106
   port: 443
   type: vless
@@ -2477,14 +2290,101 @@ proxies:
   xhttp-opts:
     path: /y64dg77dnk7xzr5k
   udp: true
-- name: NL_speednode_0019
-  password: None
-  port: 9002
-  server: 84.17.47.149
+- name: FREE-FI-au-268734
+  type: vless
+  server: 31.76.21.252
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
+    short-id: 190004e1840538bf
+  flow: xtls-rprx-vision
+  servername: lesson5.schoolpizorbz.xyz
+- name: FREE-AU-au-198eae
+  type: vless
+  server: 82.117.225.12
+  port: 443
+  tls: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: kuruish.org
+- name: FR_speednode_0007
+  port: 6103
+  server: 87.98.174.157
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: FREE-TW-au-f27b37
+  type: vless
+  server: 85.237.207.221
+  port: 443
+  tls: true
+  uuid: b59bcb5b-5150-4c6b-9227-681886197014
+  client-fingerprint: random
+  reality-opts:
+    public-key: lJz7AGWUC-ZTEIJaU5y1GRrROWJ9J_VzQRyrYPmOygs
+    short-id: fd2fa5e06670120b
+  flow: xtls-rprx-vision
+  servername: dl.google.com
+- name: FREE-SG-au-720dee
+  type: vmess
+  server: 149.88.107.51
+  port: 1270
+  cipher: auto
+  tls: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  servername: xmfhlpy.com
+- name: MX - zhuhai.uk
+  type: socks5
+  server: 94.194.165.32
+  port: 62000
+  username: QyVdo5ks
+  password: lcFa8dTH
+- name: FREE-NL-au-3cad21
+  type: vless
+  server: 130.12.242.106
+  port: 443
+  tls: true
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+  client-fingerprint: random
+  reality-opts:
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+    short-id: 15affa0af66dfc79
+  flow: xtls-rprx-vision
+  servername: deepl.com
+- name: NL_speednode_0016
+  password: 'null'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: NL_speednode_0015
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: FREE-NL-au-9cacfe
+  type: vless
+  server: 86.54.28.75
+  port: 443
+  tls: true
+  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
+    short-id: 1d86d17709852910
+  flow: xtls-rprx-vision
+  servername: www.apple.com
 - name: NL - zhuhai.uk
   type: http
   server: 84.17.47.150
@@ -2494,13 +2394,64 @@ proxies:
   tls: true
   sni: 84.17.47.150
   skip-cert-verify: true
-- name: DK_speednode_0006
+- name: NL_speednode_0018
+  password: 'null'
   port: 9002
-  server: 158.173.154.5
+  server: 84.17.47.147
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: 'null'
+- name: FREE-US-au-57a8b1
+  type: vless
+  server: 198.247.127.131
+  port: 443
+  tls: true
+  uuid: 59548d2d-5d7c-4328-aa81-0d5614da0c1b
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: vmHHRwA9ER6c8dfgtL-gh2HBMCvjySy1xLimqYpLiCI
+    short-id: ''
+  flow: xtls-rprx-vision
+  servername: addons.mozilla.org
+- name: NL_speednode_0022
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0019
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FREE-GB-au-c79f5b
+  type: ss
+  server: 18.171.166.6
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: DK_speednode_0004
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DE - zhuhai.uk 02
+  type: http
+  server: 158.173.154.5
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 158.173.154.5
+  skip-cert-verify: true
 - name: FREE-SE-au-104d97
   type: vmess
   server: leviko-se3307.shopingggg.ir
@@ -2510,51 +2461,14 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   servername: xmfhlpy.com
-- name: FREE-AU-au-198eae
-  type: vless
-  server: 82.117.225.12
-  port: 443
-  tls: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  servername: kuruish.org
-- name: 🇩🇪 德国 | DEU
-  server: sandstone.gerqix.online
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  servername: sandstone.gerqix.online
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de6.v1
-  udp: true
-- name: DK_speednode_0004
+- name: NL_speednode_0020
+  password: None
   port: 9002
-  server: 158.173.154.1
+  server: 84.17.47.123
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: FREE-BR-au-7046ce
-  type: vmess
-  server: 103.88.232.55
-  port: 1270
-  cipher: auto
-  tls: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  servername: xmfhlpy.com
-- name: FREE-SG-au-a1c4d8
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
 - name: DK_speednode_0005
   password: None
   port: 9002
@@ -2563,17 +2477,40 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: FREE-TW-au-152522
-  type: vless
-  server: 166.0.198.22
-  port: 443
+- name: FREE-TH-au-55db99
+  type: ss
+  server: 45.144.164.241
+  port: 1081
+  cipher: chacha20-ietf-poly1305
+  password: zb8h0wioqz3in16h
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
   tls: true
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  servername: navi.bankrate.com
+  type: http
+  udp: true
+- name: AL - zhuhai.uk
+  type: http
+  server: 91.92.250.33
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: MX - zhuhai.uk 02
+  type: socks5
+  server: 144.225.47.161
+  port: 42000
+  username: Tek2x6av
+  password: DJy1T0dt
+- name: DE_speednode_0004
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: FREE-BG-au-1d15d2
   type: vless
   server: 170.168.43.28
@@ -2586,27 +2523,68 @@ proxies:
     short-id: c8ac2d3510a3907b
   flow: xtls-rprx-vision
   servername: betmenvpn.store
-- name: FREE-KZ-au-31bce3
+- name: FREE-NL-au-168be0
   type: vless
-  server: 196.198.111.181
-  port: 8443
+  server: free-amsterdam-node-1.cloudwidecdn.com
+  port: 443
   tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
+    short-id: 1d86d17709852910
   flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-- name: FREE-NL-au-86b8de
+  servername: www.apple.com
+- name: FREE-BG-au-fc20fb
   type: vless
-  server: 51.158.206.19
-  port: 23576
+  server: 195.123.226.21
+  port: 443
   tls: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
   client-fingerprint: random
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: ''
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
   flow: xtls-rprx-vision
-  servername: fuck.rkn
-- name: 🇳🇱 荷兰 | NLD 6
+  servername: gateway.icloud.com
+- name: FREE-HK-au-4fc8ac
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  tls: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: kuruish.org
+- name: 🇫🇷 法国 | FRA
+  server: 186.246.8.13
+  port: 443
+  type: vless
+  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: wnl.bootless.ru
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/stream
+    host: wnl.bootless.ru
+    mode: auto
+  udp: true
+- name: FREE-RU-au-0c6da6
+  type: vless
+  server: 136.148.83.69
+  port: 443
+  tls: true
+  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+  servername: szqbx-ru-77dc.my-fade.cloud
+- name: FREE-JP-au-fc03bd
+  type: ss
+  server: 8.216.4.146
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇳🇱 荷兰 | NLD 2
   server: 201.34.142.108
   port: 443
   type: vless
@@ -2618,136 +2596,19 @@ proxies:
     path: /assets/nlrelay01/
     mode: auto
   udp: true
-- name: HK - zhuhai.uk 02
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  skip-cert-verify: true
-- name: FREE-KZ-au-fec10d
+- name: FREE-FI-au-c02f96
   type: vless
-  server: 196.198.111.182
-  port: 8443
-  tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-- name: FREE-KZ-au-00e8c7
-  type: vless
-  server: 196.198.111.189
-  port: 8443
-  tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-- name: 🇺🇸 美国 | USA 6
-  server: 162.35.101.177
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-- name: FREE-TH-au-c1ff8f
-  type: vmess
-  server: 119.46.51.45
-  port: 37515
-  cipher: auto
-  uuid: 9b76bc31-17a5-4454-934a-8d5fb602cd70
-  alterId: 0
-- name: FREE-SC-au-b0a7de
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  servername: api-v1-6b09ce88.vmagnum.win
-- name: FREE-RU-au-91698e
-  type: vless
-  server: 136.148.83.71
+  server: lesson10.schoolpizorbz.xyz
   port: 443
   tls: true
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: wccfu-ru-79dc.my-fade.cloud
-- name: FREE-US-au-d78f3b
-  type: vmess
-  server: 38.110.1.246
-  port: 18000
-  cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: FREE-RU-au-a34132
-  type: vless
-  server: one.alpheratzz.org
-  port: 8443
-  tls: true
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-- name: 美国 407
-  type: vmess
-  network: ws
-  server: 172.64.145.93
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- name: FREE-RU-au-00e175
-  type: vless
-  server: 168.113.143.31
-  port: 443
-  tls: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  client-fingerprint: safari
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  flow: xtls-rprx-vision
-  servername: glyphs.larchstatic.com
-- name: 🇩🇪 德国 | DEU 13
-  server: cobblestone.merlano.monster
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  servername: cobblestone.merlano.monster
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de5.v1
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 2-2
-  server: vl-x2.qz10086.top
-  port: 37998
-  type: vless
-  uuid: d235ad20-8f30-441e-871e-ee2695e4c430
-  tls: true
-  packet-encoding: xudp
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: j7lihAdLvNKWg67WMGQsRSM8WFbaUK5dAi7D2R7iXHM
-    short-id: d5a01375
-  servername: www.apple.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 | NLD
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  flow: xtls-rprx-vision
+  servername: lesson10.schoolpizorbz.xyz
+- name: 🇳🇱 荷兰 | NLD 4
   server: lesson134.schoolpizorbz.xyz
   port: 443
   type: vless
@@ -2771,6 +2632,59 @@ proxies:
   tls: true
   sni: 134.65.17.77
   skip-cert-verify: true
+- name: FREE-KR-au-64e3ce
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: FREE-KZ-au-00e8c7
+  type: vless
+  server: 196.198.111.189
+  port: 8443
+  tls: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+- name: FREE-KZ-au-d0f735
+  type: vless
+  server: 196.198.111.166
+  port: 8443
+  tls: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+- name: FREE-KZ-au-31bce3
+  type: vless
+  server: 196.198.111.181
+  port: 8443
+  tls: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+- name: FREE-GB-au-41c509
+  type: vless
+  server: 194.147.88.91
+  port: 20116
+  tls: true
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  client-fingerprint: edge
+  reality-opts:
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
+  flow: xtls-rprx-vision
+  servername: betmenvpn.store
+- name: DE - zhuhai.uk
+  type: http
+  server: 167.172.172.190
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  sni: a7acacbe.acsnet.co
+  skip-cert-verify: true
 - name: FREE-GB-au-167a5f
   type: vless
   server: 46.250.240.80
@@ -2782,15 +2696,134 @@ proxies:
     public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
     short-id: 3611e663b53177f2
   servername: www.cloudflare.com
-- name: DE - zhuhai.uk
-  type: http
-  server: 167.172.172.190
+- name: FREE-RU-au-00e175
+  type: vless
+  server: 168.113.143.31
   port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
   tls: true
-  sni: a7acacbe.acsnet.co
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  client-fingerprint: safari
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  flow: xtls-rprx-vision
+  servername: glyphs.larchstatic.com
+- name: RO_speednode_0024
+  password: None
+  port: 9002
+  server: 193.176.84.24
   skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇰🇷KR_2|1.7MB/s
+  port: 1080
+  server: 183.106.215.208
+  skip-cert-verify: true
+  type: socks5
+- name: KR - zhuhai.uk 02
+  type: socks5
+  server: 59.11.209.162
+  port: 1080
+- name: 🇷🇺 俄罗斯 | RUS 6
+  server: 194.156.117.6
+  port: 443
+  type: vless
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
+  udp: true
+- name: FREE-FI-au-1b58f9
+  type: vless
+  server: lesson5.schoolpizorbz.xyz
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
+    short-id: 190004e1840538bf
+  flow: xtls-rprx-vision
+  servername: lesson5.schoolpizorbz.xyz
+- name: FREE-RU-au-a34132
+  type: vless
+  server: one.alpheratzz.org
+  port: 8443
+  tls: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+- name: FREE-GB-au-21c87a
+  type: vless
+  server: 82.39.171.12
+  port: 443
+  tls: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+- name: SE - zhuhai.uk
+  type: http
+  server: 77.221.136.60
+  port: 8443
+  tls: true
+  sni: 77.221.136.60
+  skip-cert-verify: true
+- name: FREE-AE-au-ed9aae
+  type: vless
+  server: 31.58.191.71
+  port: 41222
+  tls: true
+  uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
+    short-id: 9c0a9eaa94e8bb22
+  servername: sso.passport.yandex.ru
+- name: FREE-FI-au-386e60
+  type: vless
+  server: lesson11.schoolpizorbz.xyz
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
+    short-id: a16c828fc2b70207
+  flow: xtls-rprx-vision
+  servername: lesson11.schoolpizorbz.xyz
+- name: HK - zhuhai.uk 02
+  type: http
+  server: 119.28.24.235
+  port: 3128
+  tls: true
+  skip-cert-verify: true
+- name: FREE-IN-au-7a7589
+  type: vless
+  server: 185.67.126.88
+  port: 443
+  tls: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  servername: kuruish.org
+- name: FREE-IN-au-3fda79
+  type: vless
+  server: 178.212.35.198
+  port: 443
+  tls: true
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
 - type: vmess
   name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   server: 188.114.99.137
@@ -2807,197 +2840,12 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: RO_speednode_0024
-  password: None
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FREE-CA-au-099b7e
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  tls: true
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-- name: SE - zhuhai.uk
-  type: http
-  server: 77.221.136.60
-  port: 8443
-  tls: true
-  sni: 77.221.136.60
-  skip-cert-verify: true
-- name: FREE-JP-au-98a9b0
-  type: vless
-  server: jp.075661.xyz
-  port: 46935
-  tls: true
-  uuid: 7a87d516-058e-495a-bc09-e527178639b4
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
-    short-id: e582410c5e3ccd68
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-- name: 美国 410
-  type: vmess
-  network: ws
-  server: 172.67.190.164
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- name: FREE-DE-au-973c49
-  type: vless
-  server: 169.40.42.35
-  port: 443
-  tls: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-- name: MX - zhuhai.uk
+- name: HK - zhuhai.uk
   type: socks5
-  server: 94.194.165.32
-  port: 62000
-  username: QyVdo5ks
-  password: lcFa8dTH
-- name: FREE-GB-au-37bff0
-  type: vless
-  server: 46.250.250.149
-  port: 2053
-  tls: true
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  servername: www.cloudflare.com
-- name: FREE-GB-au-21c87a
-  type: vless
-  server: 82.39.171.12
-  port: 443
-  tls: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-- name: 🇩🇪 德国 | DEU 2
-  server: pebble.gerqix.online
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  servername: windlass.gerqix.online
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de2.v1
-  udp: true
-- name: 🇩🇪 德国 | DEU 6
-  server: sunfield.moltex.click
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: fennel.moltex.click
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/de1/sync
-    host: sunfield.moltex.click
-    mode: auto
-  udp: true
-- name: FREE-IN-au-3fda79
-  type: vless
-  server: 178.212.35.198
-  port: 443
-  tls: true
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-- name: 🇩🇪 德国 | DEU 11
-  server: copperplate.gerqix.online
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: copperplate.gerqix.online
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/de6/sync
-    host: copperplate.gerqix.online
-    mode: auto
-  udp: true
-- name: FREE-SE-au-462e1c
-  type: vless
-  server: 179.253.154.154
-  port: 443
-  tls: true
-  uuid: 75fd076a-5374-466d-a41e-2c24ca577351
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo
-    short-id: 041a595c72d82db0
-  flow: xtls-rprx-vision
-  servername: reeltiles.com
-- name: FREE-FI-au-386e60
-  type: vless
-  server: lesson11.schoolpizorbz.xyz
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
-    short-id: a16c828fc2b70207
-  flow: xtls-rprx-vision
-  servername: lesson11.schoolpizorbz.xyz
-- name: FREE-IN-au-7a7589
-  type: vless
-  server: 185.67.126.88
-  port: 443
-  tls: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  servername: kuruish.org
-- name: MX - zhuhai.uk 02
-  type: socks5
-  server: 144.225.47.161
-  port: 42000
-  username: Tek2x6av
-  password: DJy1T0dt
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
 - name: FREE-IN-au-306238
   type: vless
   server: in.smrtai.top
@@ -3009,10 +2857,48 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-- name: KR - zhuhai.uk 02
-  type: socks5
-  server: 59.11.209.162
-  port: 1080
+- name: FREE-HK-au-bf2a5c
+  type: vless
+  server: 210.0.244.192
+  port: 443
+  tls: true
+  uuid: bce79198-02ad-498a-82a1-cbf913a70bf3
+  client-fingerprint: random
+  reality-opts:
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+    short-id: d9f3337cac6cfb
+  servername: cloudflare.com
+- name: 🇦🇪 阿联酋 | ARE
+  server: SUR.Deev-Guard.ir
+  port: 5444
+  type: vless
+  uuid: d1ec39e3-ad7b-4b65-9f65-813696f9a04e
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.YCimiGc6d5fr2nDJVCgxJ2VjXYK26qlsJ0OxuDe7LAI
+  network: tcp
+  udp: true
+- name: FREE-SG-au-10f5f9
+  type: vless
+  server: 103.106.229.177
+  port: 21002
+  tls: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: d9a6b52e98121db2
+  servername: www.cloudflare.com
+- name: FREE-SG-au-73484c
+  type: vless
+  server: 103.106.229.177
+  port: 21004
+  tls: true
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+  servername: www.cloudflare.com
 - name: FREE-SG-au-df3d13
   type: vless
   server: 510.150333.xyz
@@ -3046,108 +2932,179 @@ proxies:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: a51c3ccb2320024a
   servername: www.cloudflare.com
-- name: FREE-SG-au-73484c
-  type: vless
-  server: 103.106.229.177
-  port: 21004
-  tls: true
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 4e0418d648f86141
-  servername: www.cloudflare.com
-- name: FREE-SG-au-10f5f9
-  type: vless
-  server: 103.106.229.177
-  port: 21002
-  tls: true
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: d9a6b52e98121db2
-  servername: www.cloudflare.com
-- name: 🇩🇪 德国 | DEU 17
-  server: pigment.merlano.monster
+- name: 🇸🇪 瑞典 | SWE
+  server: 201.24.122.43
   port: 443
   type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  uuid: 9a3d767f-b85b-029a-819c-ae31daf2a84d
   tls: true
   alpn:
   - h2
-  - http/1.1
-  servername: fieldmark.merlano.monster
+  servername: gr.convexia.net
   client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/de2/sync
-    host: pigment.merlano.monster
-    mode: auto
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: grpc
   udp: true
-- name: FREE-KR-au-64e3ce
+- name: FREE-FI-au-fef325
   type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-- name: HK - zhuhai.uk
-  type: socks5
-  server: 47.242.19.215
-  port: 8899
-  username: admin
-  password: admin
-- name: 🇳🇱 荷兰 | NLD 7
-  server: n.polar-tram.online
-  port: 41222
-  type: vless
-  uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
+  server: 83.143.112.79
+  port: 443
   tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: safari
   reality-opts:
-    public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
-    short-id: 9c0a9eaa94e8bb22
-  servername: sso.passport.yandex.ru
-  client-fingerprint: chrome
-  network: tcp
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  flow: xtls-rprx-vision
+  servername: lesson10.schoolpizorbz.xyz
+- name: FREE-HK-au-30d16a
+  type: hysteria2
+  server: quick.634570.xyz
+  port: 34567
+  password: alvin9999.com
+  sni: quick.634570.xyz
+- name: FREE-US-au-50e82b
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: 🇸🇪 瑞典 | SWE 2
+  server: 201.24.122.43
+  port: 443
+  type: vless
+  uuid: d67f39d6-0838-029a-b945-bbae3335e332
+  tls: true
+  servername: gr.convexia.net
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: grpc
   udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.167.157
+  type: ss
+- name: FREE-US-au-95105f
+  type: vless
+  server: 148.135.86.162
+  port: 10000
+  tls: true
+  uuid: 327b1113-049e-4256-8d72-8815643dbb65
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
+    short-id: a1b2c3d4
+  flow: xtls-rprx-vision
+  servername: addons.mozilla.org
+- name: 美国 410
+  type: vmess
+  network: ws
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
 - name: KR - zhuhai.uk
   type: http
   server: 152.69.230.221
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇩🇪 德国 | DEU 14
-  server: prairie.moltex.click
+- name: FREE-US-au-056165
+  type: vless
+  server: 45.144.112.55
   port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: alderpond.moltex.click
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/de2/sync
-    host: prairie.moltex.click
-    mode: auto
-  udp: true
-- name: FREE-TW-au-14d492
-  type: vless
-  server: free.fugui.lol
-  port: 54075
-  tls: true
-  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
-  client-fingerprint: ios
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  client-fingerprint: chrome
   reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
   flow: xtls-rprx-vision
-  servername: swdist.apple.com
-- name: 🇩🇪 德国 | DEU 15
+  servername: yahoo.com
+- name: 英国 032
+  type: vless
+  network: tcp
+  server: 136.148.83.70
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: aszbk-ru-78dc.my-fade.cloud
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+- name: FREE-RU-au-91698e
+  type: vless
+  server: 136.148.83.71
+  port: 443
+  tls: true
+  uuid: 00000000-0000-0001-0000-000000000000
+  servername: wccfu-ru-79dc.my-fade.cloud
+- name: FREE-TW-au-152522
+  type: vless
+  server: 166.0.198.22
+  port: 443
+  tls: true
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: 2da72ce6
+  servername: navi.bankrate.com
+- name: FREE-GB-au-37bff0
+  type: vless
+  server: 46.250.250.149
+  port: 2053
+  tls: true
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  servername: www.cloudflare.com
+- name: FREE-RU-au-d85598
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  tls: true
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  network: ws
+  ws-opts:
+    path: /
+  servername: baza221.wba-pn.ru
+- name: TH - zhuhai.uk 02
+  type: socks5
+  server: 104.234.70.121
+  port: 42000
+  username: rnt2L4XO
+  password: KT5hiU8o
+- name: TH - zhuhai.uk 04
+  type: socks5
+  server: 82.47.152.95
+  port: 42000
+  username: userLjVB
+  password: Ks4Iab43
+- name: TH - zhuhai.uk
+  type: socks5
+  server: 82.47.152.44
+  port: 42000
+  username: userLjVB
+  password: Ks4Iab43
+- name: 🇩🇪 德国 | DEU 4
   server: s.vnexjet.ir
   port: 2083
   type: vless
@@ -3165,46 +3122,123 @@ proxies:
     mode: auto
     x-padding-bytes: 100-1000
   udp: true
-- name: 🇦🇪 阿联酋 | ARE
-  server: SUR.Deev-Guard.ir
-  port: 5444
+- name: FREE-DE-au-38aa75
   type: vless
-  uuid: d1ec39e3-ad7b-4b65-9f65-813696f9a04e
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.YCimiGc6d5fr2nDJVCgxJ2VjXYK26qlsJ0OxuDe7LAI
-  network: tcp
-  udp: true
-- name: 🇺🇸 美国 | USA 5-2
-  server: 153.56.230.6
+  server: 169.40.42.231
   port: 443
+  tls: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+- name: TH - zhuhai.uk 03
+  type: socks5
+  server: 82.47.154.22
+  port: 42000
+  username: userMGEj
+  password: KsySvCAP
+- name: 🇳🇱 荷兰 | NLD 7
+  server: n.polar-tram.online
+  port: 41222
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
   tls: true
   reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 99f2107b03f8
-- name: 🇩🇪 德国 | DEU 7
-  server: 81.200.158.26
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - http/1.1
-  servername: bookcloth.merlano.monster
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: foliose.merlano.monster
+    public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
+    short-id: 9c0a9eaa94e8bb22
+  servername: sso.passport.yandex.ru
+  client-fingerprint: chrome
+  network: tcp
   udp: true
+- name: 美国 407
+  type: vmess
+  network: ws
+  server: 172.64.145.93
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇪🇪EE_1|1.3MB/s
+  port: 8443
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  server: 31.58.212.76
+  servername: frames.larchstatic.com
+  skip-cert-verify: true
+  sni: frames.larchstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+- name: FREE-JP-au-98a9b0
+  type: vless
+  server: jp.075661.xyz
+  port: 46935
+  tls: true
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+- name: FREE-AT-au-3edf76
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: FREE-KZ-au-fec10d
+  type: vless
+  server: 196.198.111.182
+  port: 8443
+  tls: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+- name: FREE-CA-au-099b7e
+  type: vless
+  server: 209.200.246.148
+  port: 443
+  tls: true
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
+    short-id: f98843107912e782
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+- name: 🇪🇪 爱沙尼亚 | EST 2
+  server: 31.58.212.76
+  port: 8443
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  servername: frames.larchstatic.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: FREE-US-au-52b9b9
+  type: vless
+  server: 45.138.100.248
+  port: 10443
+  uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
 - name: FREE-SG-au-6659be
   type: vless
   server: 510.150333.xyz
@@ -3227,222 +3261,18 @@ proxies:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: 4e0418d648f86141
   servername: www.cloudflare.com
-- name: 🇩🇪 德国 | DEU 3
-  server: woodgrain.filnex.baby
-  port: 443
+- name: FREE-HK-au-c88917
   type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  server: 116.213.43.43
+  port: 11102
   tls: true
-  alpn:
-  - http/1.1
-  servername: larchbank.elvano.website
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: woodgrain.filnex.baby
-  udp: true
-- name: 🇭🇰 香港 | HKG 3
-  server: 8.217.1.203
-  port: 8443
-  type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  tls: true
-  flow: xtls-rprx-vision
+  uuid: 530d31fc-2690-49e4-bfc9-3f991e145008
+  client-fingerprint: chrome
   reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
+    public-key: oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0
+    short-id: ed571d022f7bc3bf
+  flow: xtls-rprx-vision
   servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: FREE-US-au-5945a6
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  cipher: aes-128-gcm
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: FREE-HK-au-4fc8ac
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  tls: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  servername: kuruish.org
-- name: FREE-US-au-540329
-  type: ss
-  server: 149.40.57.134
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 英国 032
-  type: vless
-  network: tcp
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  servername: aszbk-ru-78dc.my-fade.cloud
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: FREE-NL-au-020bce
-  type: ss
-  server: 193.29.139.147
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇷🇺 俄罗斯 | RUS 4
-  server: bookend.filnex.baby
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - http/1.1
-  servername: ferncrest.gerqix.online
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: bookend.filnex.baby
-  udp: true
-- name: FREE-GB-au-41c509
-  type: vless
-  server: 194.147.88.91
-  port: 20116
-  tls: true
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  client-fingerprint: edge
-  reality-opts:
-    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
-    short-id: c8ac2d3510a3907b
-  flow: xtls-rprx-vision
-  servername: betmenvpn.store
-- name: FREE-NL-au-3cad21
-  type: vless
-  server: 130.12.242.106
-  port: 443
-  tls: true
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-  client-fingerprint: random
-  reality-opts:
-    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
-    short-id: 15affa0af66dfc79
-  flow: xtls-rprx-vision
-  servername: deepl.com
-- name: FREE-RU-au-d85598
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  tls: true
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  network: ws
-  ws-opts:
-    path: /
-  servername: baza221.wba-pn.ru
-- name: FREE-TW-au-e34437
-  type: vless
-  server: free.fugui.lol
-  port: 54075
-  tls: true
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  client-fingerprint: ios
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  flow: xtls-rprx-vision
-  servername: swdist.apple.com
-- name: FREE-DE-au-154d31
-  type: vless
-  server: 83.243.86.189
-  port: 443
-  tls: true
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-    short-id: 3d6eb45b18abfd6a
-  servername: www.tradingview.com
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-  name: 🇱🇻LV_1|689KB/s
-  network: grpc
-  port: 443
-  server: 194.156.117.6
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  xudp: true
-- name: FREE-US-au-714fc4
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 31.58.191.71
-  port: 41222
-  type: vless
-  uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
-  tls: true
-  reality-opts:
-    public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
-    short-id: 9c0a9eaa94e8bb22
-  servername: sso.passport.yandex.ru
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: FREE-DE-au-09ce5a
-  type: vless
-  server: 169.40.42.229
-  port: 443
-  tls: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-- name: 🇭🇰 香港 | HKG 2
-  server: 8.210.92.38
-  port: 443
-  type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: FREE-FI-au-c02f96
-  type: vless
-  server: lesson10.schoolpizorbz.xyz
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  flow: xtls-rprx-vision
-  servername: lesson10.schoolpizorbz.xyz
 - name: 英国 002
   type: vless
   network: tcp
@@ -3455,89 +3285,13 @@ proxies:
   client-fingerprint: qq
   ws-opts:
     path: /
-- name: FREE-FI-au-ad5ffe
-  type: vless
-  server: lesson9.schoolpizorbz.xyz
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: safari
-  reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  flow: xtls-rprx-vision
-  servername: lesson9.schoolpizorbz.xyz
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.167.157
-  type: ss
-- name: FREE-NL-au-736d5c
-  type: vless
-  server: 51.15.16.68
-  port: 2053
-  tls: true
-  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
-  client-fingerprint: random
-  reality-opts:
-    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
-    short-id: e9272cf492b43a48
-  servername: www.apple.com
-- name: FREE-HK-au-69dadb
-  type: vless
-  server: 116.213.43.43
-  port: 11106
-  tls: true
-  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
-  client-fingerprint: random
-  reality-opts:
-    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
-    short-id: da12e31124830d42
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-RU-au-0833ba
-  type: hysteria2
-  server: 136.148.83.69
-  port: 443
-  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
-  sni: szqbx-ru-77dc.my-fade.cloud
-- name: 🇮🇩 印尼 | IDN
-  server: 130.94.95.126
-  port: 443
-  type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-  tls: true
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
-  network: tcp
-- name: FREE-CA-au-44f485
+- name: FREE-TH-au-c1ff8f
   type: vmess
-  server: 134.195.196.211
-  port: 18000
+  server: 119.46.51.45
+  port: 37515
   cipher: auto
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: 9b76bc31-17a5-4454-934a-8d5fb602cd70
   alterId: 0
-- name: TH - zhuhai.uk 03
-  type: socks5
-  server: 82.47.154.22
-  port: 42000
-  username: userMGEj
-  password: KsySvCAP
-- name: FREE-CY-au-6bfe6a
-  type: vless
-  server: 45.92.143.5
-  port: 443
-  tls: true
-  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
-  client-fingerprint: edge
-  reality-opts:
-    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
-    short-id: 246659a22149b0bf
-  servername: b2f3fet.tr2.h1clayd.click
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4
   server: 137.175.82.41
@@ -3552,24 +3306,6 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- name: FREE-FI-au-1b58f9
-  type: vless
-  server: lesson5.schoolpizorbz.xyz
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
-    short-id: 190004e1840538bf
-  flow: xtls-rprx-vision
-  servername: lesson5.schoolpizorbz.xyz
-- name: TH - zhuhai.uk 04
-  type: socks5
-  server: 82.47.152.95
-  port: 42000
-  username: userLjVB
-  password: Ks4Iab43
 - name: FREE-FI-au-d8d31d
   type: vless
   server: lesson13.schoolpizorbz.xyz
@@ -3582,48 +3318,94 @@ proxies:
     short-id: 68bf8009e520f8da
   flow: xtls-rprx-vision
   servername: lesson13.schoolpizorbz.xyz
-- name: 🇺🇸 美国 | USA
-  server: 172.245.106.236
-  port: 23567
-  type: vmess
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
-- name: FREE-HK-au-c88917
+- name: 🇺🇸 美国 | USA 5-2
+  server: 153.56.230.6
+  port: 443
   type: vless
-  server: 116.213.43.43
-  port: 11102
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  uuid: 530d31fc-2690-49e4-bfc9-3f991e145008
-  client-fingerprint: chrome
   reality-opts:
-    public-key: oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0
-    short-id: ed571d022f7bc3bf
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-- name: FREE-US-au-0d21a8
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 99f2107b03f8
+- name: FREE-US-au-2bfb72
   type: vless
-  server: latvia-1.shared-download.vip
+  server: 162.35.173.194
   port: 443
   tls: true
-  uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   client-fingerprint: firefox
   reality-opts:
-    public-key: bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ
-    short-id: 6ba85179e30d4fc2
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
   flow: xtls-rprx-vision
-  servername: latvia-1.shared-download.vip
+  servername: e293c7t.us3.h1clayd.click
+- type: hysteria
+  name: 🇫🇷_FR_法国_IPV4
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: FREE-FI-au-ad5ffe
+  type: vless
+  server: lesson9.schoolpizorbz.xyz
+  port: 443
+  tls: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: safari
+  reality-opts:
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: 06df4d3e93672c24
+  flow: xtls-rprx-vision
+  servername: lesson9.schoolpizorbz.xyz
+- name: FREE-NL-au-736d5c
+  type: vless
+  server: 51.15.16.68
+  port: 2053
+  tls: true
+  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
+  client-fingerprint: random
+  reality-opts:
+    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
+    short-id: e9272cf492b43a48
+  servername: www.apple.com
+- name: FREE-US-au-3d6334
+  type: vless
+  server: 179.254.94.184
+  port: 443
+  tls: true
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+  flow: xtls-rprx-vision
+  servername: www.bing.com
+- name: FREE-DE-au-c9df1c
+  type: vless
+  server: 169.40.42.90
+  port: 443
+  tls: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+  servername: yahoo.com
 - type: vless
   name: 🇮🇱IL以色列丨yoyapai.com
   server: 136.148.208.221
@@ -3639,65 +3421,37 @@ proxies:
   reality-opts:
     public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
     short-id: 8d0d0679f42ffd98
-- name: 🇰🇷KR_2|1.7MB/s
-  port: 1080
-  server: 183.106.215.208
-  skip-cert-verify: true
-  type: socks5
-- name: FREE-US-au-57a8b1
-  type: vless
-  server: 198.247.127.131
+- name: FREE-JP-au-94bb2e
+  type: hysteria2
+  server: jpk.wentibuxiaobuda.xyz
   port: 443
-  tls: true
-  uuid: 59548d2d-5d7c-4328-aa81-0d5614da0c1b
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: vmHHRwA9ER6c8dfgtL-gh2HBMCvjySy1xLimqYpLiCI
-    short-id: ''
-  flow: xtls-rprx-vision
-  servername: addons.mozilla.org
-- name: FREE-AE-au-ed9aae
-  type: vless
+  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
+- name: FREE-US-au-714fc4
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: 🇳🇱 荷兰 | NLD
   server: 31.58.191.71
   port: 41222
-  tls: true
+  type: vless
   uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
-  client-fingerprint: firefox
+  tls: true
   reality-opts:
     public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
     short-id: 9c0a9eaa94e8bb22
   servername: sso.passport.yandex.ru
-- name: FREE-TR-au-a94393
-  type: vless
-  server: b2f3fet.tr2.h1clayd.click
-  port: 443
-  tls: true
-  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
   client-fingerprint: firefox
-  reality-opts:
-    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
-    short-id: 246659a22149b0bf
-  servername: b2f3fet.tr2.h1clayd.click
-- type: hysteria
-  name: 🇫🇷_FR_法国_IPV4
-  server: 62.210.124.132
-  port: 24667
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: TH - zhuhai.uk
-  type: socks5
-  server: 82.47.152.44
-  port: 42000
-  username: userLjVB
-  password: Ks4Iab43
+  network: tcp
+  udp: true
+- name: FREE-FR-au-bc9daf
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇱 荷兰 | NLD-2
   server: 8a2e72t.nl20.h1clayd.shop
   port: 443
@@ -3712,56 +3466,25 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: FREE-TH-au-55db99
-  type: ss
-  server: 45.144.164.241
-  port: 1081
-  cipher: chacha20-ietf-poly1305
-  password: zb8h0wioqz3in16h
-- name: 🇩🇪 德国 | DEU 16
-  server: msl-fl-100.marshonet.store
-  port: 8228
-  type: trojan
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  sni: msl-fl-100.marshonet.store
-  alpn:
-  - h2
-  skip-cert-verify: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: trgrpc
-  udp: true
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 104.234.70.121
-  port: 42000
-  username: rnt2L4XO
-  password: KT5hiU8o
-- name: FREE-US-au-77d859
+- name: FREE-US-au-d78f3b
+  type: vmess
+  server: 38.110.1.246
+  port: 18000
+  cipher: auto
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+- name: FREE-MY-au-c7c461
   type: vless
-  server: 205.186.112.19
-  port: 443
+  server: vl-x2.qz10086.top
+  port: 37998
   tls: true
-  uuid: f1a04d4c-56b3-4f93-a4ec-91a5039a48bd
-  client-fingerprint: chrome
+  uuid: d235ad20-8f30-441e-871e-ee2695e4c430
+  client-fingerprint: firefox
   reality-opts:
-    public-key: cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY
-    short-id: cce23a6bce3bc925
+    public-key: j7lihAdLvNKWg67WMGQsRSM8WFbaUK5dAi7D2R7iXHM
+    short-id: d5a01375
   flow: xtls-rprx-vision
-  servername: www.amazon.com
-- name: 🇮🇱 以色列 | ISR
-  server: 71b840t.de7.h1clayd.click
-  port: 443
-  type: vless
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  tls: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
+  servername: www.apple.com
 - type: vless
   name: 🇸🇨_塞舌尔 (10)
   server: 196.196.148.76
@@ -3777,16 +3500,44 @@ proxies:
   reality-opts:
     public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
     short-id: 8d0d0679f42ffd98
-- name: FREE-DE-au-debe06
+- name: FREE-US-au-77d859
   type: vless
-  server: 89.167.2.185
-  port: 993
+  server: 205.186.112.19
+  port: 443
   tls: true
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
-  network: ws
-  ws-opts:
-    path: /
-  servername: ifi1.modemjibi.com
+  uuid: f1a04d4c-56b3-4f93-a4ec-91a5039a48bd
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY
+    short-id: cce23a6bce3bc925
+  flow: xtls-rprx-vision
+  servername: www.amazon.com
+- name: FREE-BY-au-2dd1f1
+  type: vless
+  server: 178.172.227.124
+  port: 10444
+  tls: true
+  uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
+  client-fingerprint: ios
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  flow: xtls-rprx-vision
+  servername: ads.x5.ru
+- name: 🇺🇸 美国 | USA 3
+  server: 179.253.154.154
+  port: 443
+  type: vless
+  uuid: 75fd076a-5374-466d-a41e-2c24ca577351
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo
+    short-id: 041a595c72d82db0
+  servername: reeltiles.com
+  client-fingerprint: qq
+  network: tcp
+  udp: true
 - type: vless
   name: 🇳🇱NL荷兰丨yoyapai.com (2)
   server: 196.245.52.183
@@ -3805,462 +3556,477 @@ proxies:
   xhttp-opts:
     path: /d20896a4ce30
     mode: auto
-- name: FREE-US-au-15a441
+- name: FREE-CY-au-6bfe6a
+  type: vless
+  server: 45.92.143.5
+  port: 443
+  tls: true
+  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
+  client-fingerprint: edge
+  reality-opts:
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+    short-id: 246659a22149b0bf
+  servername: b2f3fet.tr2.h1clayd.click
+- name: FREE-HK-au-69dadb
+  type: vless
+  server: 116.213.43.43
+  port: 11106
+  tls: true
+  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  client-fingerprint: random
+  reality-opts:
+    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
+    short-id: da12e31124830d42
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+- name: FREE-TR-au-a94393
+  type: vless
+  server: b2f3fet.tr2.h1clayd.click
+  port: 443
+  tls: true
+  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+    short-id: 246659a22149b0bf
+  servername: b2f3fet.tr2.h1clayd.click
+- name: FREE-IR-au-9dede2
   type: vmess
-  server: 169.197.142.22
+  server: ir.wbzo.ir
+  port: 2030
+  cipher: auto
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+- name: FREE-JP-au-67e2f2
+  type: vless
+  server: 168.110.21.56
+  port: 18461
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+- name: FREE-CA-au-44f485
+  type: vmess
+  server: 134.195.196.211
   port: 18000
   cipher: auto
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
-- name: 🇭🇰 香港 | HKG
-  server: 47.86.90.31
-  port: 443
-  type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  tls: true
+- name: 🇩🇪 德国 | DEU 9
+  server: 170.168.5.149
+  port: 8228
+  type: trojan
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  sni: msl-fl-100.marshonet.store
+  alpn:
+  - h2
   skip-cert-verify: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
+  network: grpc
+  grpc-opts:
+    grpc-service-name: trgrpc
   udp: true
-- name: FREE-JP-au-94bb2e
-  type: hysteria2
-  server: jpk.wentibuxiaobuda.xyz
-  port: 443
-  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
-- name: FREE-NL-au-90722d
-  type: vless
-  server: 31.77.13.2
-  port: 443
-  tls: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: I935dNNphFajETA83ynOilN61A0RRgzoZFF-6pZSu3Q
-    short-id: afd0d3b703f1ed70
-  flow: xtls-rprx-vision
-  servername: lesson67.schoolpizorbz.xyz
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
   - FREE-US-au-ea917d
   - FREE-US-au-2c2981
-  - FREE-US-au-bdbd71
-  - FREE-US-au-2fc555
-  - FREE-US-au-2f9251
-  - FREE-US-au-04624e
-  - FREE-US-au-7e4f89
-  - FREE-US-au-70580e
-  - FREE-US-au-bb00bb
-  - FREE-US-au-505e3c
-  - FREE-US-au-8c1d7d
-  - FREE-US-au-026d64
-  - FREE-US-au-9ca6f4
-  - FREE-US-au-df614e
-  - FREE-US-au-09a514
-  - FREE-US-au-e86182
-  - FREE-US-au-787aac
-  - FREE-US-au-52b9b9
   - FREE-US-au-03c673
-  - FREE-US-au-ecd52a
-  - FREE-US-au-fd54e1
-  - FREE-US-au-6eb27e
-  - 🇺🇸 美国 | USA 2
+  - FREE-US-au-e86182
+  - FREE-US-au-540329
+  - FREE-US-au-09a514
   - US - zhuhai.uk 06
-  - 🇺🇸US_1|577KB/s
-  - FREE-US-au-db9a93
-  - FREE-US-au-e53ed4
-  - FREE-US-au-1881cc
-  - FREE-US-au-d748c3
-  - FREE-US-au-50e82b
-  - FREE-US-au-b3ed0c
-  - FREE-US-au-0b3eb6
-  - FREE-US-au-b0d955
-  - FREE-US-au-368dee
-  - FREE-US-au-5bff0e
-  - FREE-US-au-0fb8f8
-  - FREE-US-au-1070ad
-  - FREE-US-au-15a3e9
-  - FREE-US-au-373f57
-  - FREE-US-au-64584d
-  - FREE-US-au-faac5a
-  - FREE-US-au-4609bf
-  - FREE-US-au-8cedb5
-  - FREE-US-au-8938bc
-  - FREE-US-au-2b9d1e
-  - FREE-US-au-667874
-  - FREE-US-au-4ff8d9
-  - FREE-US-au-cb4694
-  - FREE-CA-au-cf4b96
-  - FREE-US-au-cea9fc
-  - FREE-US-au-e92a58
-  - FREE-US-au-775292
-  - FREE-US-au-590392
-  - FREE-US-au-94909e
-  - FREE-US-au-bbb934
-  - FREE-US-au-7e7aac
-  - FREE-US-au-c902ad
-  - 🇺🇸 美国 | USA 3
-  - FREE-US-au-a28299
-  - FREE-US-au-804c8f
-  - FREE-US-au-2f0060
-  - FREE-US-au-7f7e2c
-  - FREE-US-au-c0500c
-  - FREE-US-au-976386
-  - FREE-US-au-464ff2
-  - FREE-US-au-793a62
-  - FREE-US-au-8fc6be
-  - FREE-US-au-1023b4
-  - FREE-US-au-c52933
-  - FREE-US-au-2efb5b
-  - FREE-US-au-3787e5
-  - FREE-US-au-fd214b
-  - FREE-US-au-9c92bc
-  - FREE-US-au-11fc5e
-  - FREE-US-au-6ecd69
-  - FREE-US-au-a00499
-  - FREE-CA-au-a401aa
-  - FREE-CA-au-1f83d7
-  - FREE-US-au-2436fd
-  - FREE-US-au-59cc26
-  - FREE-US-au-292110
-  - US - zhuhai.uk 05
-  - FREE-US-au-81c97c
-  - FREE-US-au-1a563e
-  - FREE-US-au-e8a110
-  - US - zhuhai.uk 03
-  - FREE-US-au-2a2679
-  - FREE-CA-au-ada29c
-  - FREE-US-au-d055cd
-  - FREE-US-au-b2cb9b
-  - US - zhuhai.uk 04
-  - FREE-US-au-5821c2
-  - FREE-US-au-05fd0c
-  - FREE-US-au-40836c
-  - FREE-US-au-60806e
-  - FREE-DE-au-38aa75
-  - 🇺🇸 美国 | USA 7
-  - FREE-US-au-ef48d7
-  - FREE-US-au-a6d03f
-  - FREE-DE-au-1a45c8
-  - FREE-US-au-1fa76f
-  - FREE-DE-au-c9df1c
-  - FREE-IL-au-3aa6b3
-  - FREE-US-au-056165
+  - FREE-US-au-70580e
+  - FREE-US-au-9ca6f4
+  - FREE-US-au-8c1d7d
+  - FREE-US-au-2f9251
+  - FREE-US-au-7e4f89
   - FREE-US-au-33e09a
-  - FREE-GB-au-e9fd11
-  - FREE-JP-au-58fca1
-  - FREE-JP-au-67e2f2
-  - FREE-JP-au-bb83ca
-  - FREE-JP-au-ef77a3
-  - FREE-JP-au-863e0e
-  - FREE-JP-au-4dfa95
-  - FREE-JP-au-b02aab
-  - FREE-JP-au-16539f
+  - FREE-US-au-8fc6be
+  - FREE-US-au-5bff0e
+  - FREE-US-au-e92624
+  - FREE-US-au-4609bf
+  - 🇺🇸 美国 | USA 6
+  - FREE-US-au-db9a93
+  - FREE-US-au-fd54e1
+  - FREE-US-au-e92a58
+  - FREE-US-au-2f0060
+  - FREE-US-au-2fc555
+  - FREE-US-au-04624e
+  - FREE-US-au-026d64
+  - FREE-US-au-787aac
+  - FREE-US-au-464ff2
+  - 🇺🇸US_1|577KB/s
+  - FREE-US-au-d748c3
+  - FREE-US-au-64584d
+  - FREE-US-au-5945a6
+  - FREE-US-au-15a441
+  - FREE-US-au-b3ed0c
+  - FREE-US-au-1070ad
+  - FREE-US-au-faac5a
+  - 🇺🇸 美国 | USA 4
+  - FREE-US-au-e53ed4
+  - FREE-US-au-0fb8f8
+  - FREE-US-au-8cedb5
+  - FREE-US-au-bb00bb
+  - FREE-US-au-cb4694
+  - FREE-US-au-df614e
+  - FREE-US-au-2b9d1e
+  - FREE-US-au-94909e
+  - FREE-US-au-667874
+  - FREE-US-au-15a3e9
+  - FREE-US-au-b0d955
+  - US - zhuhai.uk 03
+  - US - zhuhai.uk 04
+  - FREE-US-au-b2cb9b
+  - US - zhuhai.uk 05
+  - FREE-US-au-373f57
+  - FREE-US-au-2efb5b
+  - FREE-US-au-1881cc
+  - FREE-US-au-ecd52a
+  - FREE-US-au-c0500c
+  - FREE-CA-au-ada29c
+  - FREE-US-au-4ff8d9
+  - FREE-US-au-0b3eb6
+  - FREE-US-au-11fc5e
+  - FREE-US-au-e8a110
+  - FREE-US-au-7f7e2c
+  - FREE-US-au-fd214b
+  - FREE-US-au-7e7aac
+  - FREE-US-au-1fa76f
+  - FREE-US-au-793a62
+  - FREE-US-au-8938bc
+  - FREE-US-au-976386
+  - FREE-US-au-bbb934
+  - FREE-US-au-804c8f
+  - FREE-US-au-590392
+  - FREE-US-au-1023b4
+  - FREE-US-au-40836c
+  - FREE-US-au-9c92bc
+  - FREE-US-au-c52933
+  - FREE-CA-au-cf4b96
+  - FREE-US-au-775292
+  - FREE-US-au-bdbd71
+  - FREE-US-au-a28299
+  - FREE-US-au-cea9fc
+  - FREE-US-au-a00499
+  - FREE-US-au-05fd0c
+  - FREE-US-au-2436fd
+  - FREE-US-au-505e3c
+  - FREE-US-au-d055cd
+  - FREE-US-au-59cc26
+  - FREE-US-au-368dee
+  - FREE-US-au-292110
+  - FREE-IL-au-3aa6b3
+  - FREE-US-au-81c97c
+  - US - zhuhai.uk
+  - FREE-US-au-3787e5
+  - FREE-US-au-1a563e
+  - FREE-CA-au-1f83d7
+  - 🇺🇸 美国 | USA
+  - FREE-US-au-ef48d7
+  - FREE-US-au-6ecd69
+  - US - zhuhai.uk 02
+  - FREE-US-au-5821c2
+  - FREE-US-au-a6d03f
+  - FREE-US-au-60806e
+  - FREE-US-au-2a2679
+  - 🇺🇸 美国 | USA 2
+  - FREE-CA-au-a401aa
+  - FREE-DE-au-1a45c8
+  - 🇺🇸 美国 | USA 5
+  - FREE-US-au-c902ad
   - FREE-JP-au-61c45e
+  - FREE-JP-au-fb66a7
+  - FREE-JP-au-5720e0
+  - FREE-JP-au-d4fc1b
+  - FREE-JP-au-58fca1
+  - FREE-JP-au-15b571
+  - FREE-JP-au-16539f
+  - FREE-JP-au-4dfa95
+  - FREE-JP-au-92a173
   - FREE-JP-au-08f2a5
   - FREE-JP-au-4b786e
   - FREE-JP-au-7a5ffa
   - FREE-JP-au-ce6c25
+  - FREE-JP-au-e9ecc8
+  - FREE-JP-au-ef77a3
   - FREE-JP-au-524de9
-  - FREE-JP-au-d4fc1b
-  - FREE-JP-au-2fc5a0
+  - FREE-JP-au-8b835e
   - FREE-JP-au-e179b9
+  - FREE-JP-au-bb83ca
   - FREE-JP-au-ee04f4
-  - FREE-JP-au-15b571
-  - FREE-GB-au-a0ceb4
-  - FREE-JP-au-bf67e2
-  - FREE-JP-au-fc03bd
-  - 🇩🇪 德国 | DEU 4
-  - FREE-NL-au-a9a1f5
+  - FREE-DE-au-973c49
   - FREE-JP-au-a95d2d
+  - FREE-JP-au-863e0e
+  - FREE-JP-au-bf67e2
   - FREE-JP-au-93dcd6
-  - FREE-DE-au-76ce3f
-  - US - zhuhai.uk
-  - FREE-GB-au-01f182
-  - FREE-DE-au-2b8ebf
-  - FREE-US-au-3d6334
-  - FREE-GB-au-e68024
-  - FREE-SE-au-cf8d7c
+  - FREE-DE-au-359901
+  - 🇺🇸 美国 | USA 7
+  - FREE-GB-au-e9fd11
+  - FREE-DE-au-aa84c9
+  - FREE-NL-au-a9a1f5
   - FREE-DE-au-32d75d
-  - FREE-GB-au-9c22b6
+  - FREE-DE-au-b19cdb
+  - FREE-GB-au-7a7ae2
+  - FREE-SE-au-cf8d7c
+  - FREE-DE-au-2b8ebf
   - FREE-GB-au-a65c3d
+  - FREE-GB-au-6d963d
   - FREE-GB-au-6a70ca
   - FREE-GB-au-5afa67
-  - FREE-GB-au-9493f9
-  - FREE-GB-au-76ee10
-  - FREE-GB-au-f250d5
-  - FREE-GB-au-7a7ae2
-  - FREE-GB-au-6766c6
-  - FREE-GB-au-2086ea
-  - 🇩🇪_DE_德国_IPV4
-  - 🇬🇧25@exclavevpn
-  - 🇮🇹 意大利 | ITA 7
-  - FREE-GB-au-435234
-  - '🇬🇧 英国 | GBR #1'
-  - 🇮🇹 意大利 | ITA 11
-  - FREE-GB-au-521c7f
-  - FREE-GB-au-aa8661
-  - 🇮🇹 意大利 | ITA 10
-  - 🇮🇹 意大利 | ITA 2
-  - FREE-DE-au-185588
-  - FREE-DE-au-359901
-  - FREE-AE-au-cf049b
-  - FREE-GB-au-443e68
-  - 🇮🇹 意大利 | ITA 4
-  - 🇮🇹 意大利 | ITA 6
-  - FREE-FR-au-bc9daf
-  - 🇮🇹 意大利 | ITA 8
-  - '🇬🇧 英国 | GBR #3'
+  - FREE-GB-au-01f182
+  - FREE-AE-au-85f894
+  - FREE-DE-au-09ce5a
   - FREE-US-au-c8efdc
-  - 🇮🇹 意大利 | ITA 9
+  - FREE-GB-au-9493f9
+  - 🇮🇹 意大利 | ITA 8
+  - FREE-GB-au-aa8661
+  - FREE-GB-au-76ee10
+  - FREE-GB-au-2086ea
+  - '🇮🇹 意大利 | ITA #1'
   - 🇮🇹 意大利 | ITA
-  - 🇺🇸 美国 | USA 5
+  - FREE-GB-au-443e68
+  - 🇮🇹 意大利 | ITA 6
+  - FREE-GB-au-435234
+  - FREE-IT-au-f48d3f
   - 🇮🇹 意大利 | ITA 3
-  - FREE-JP-au-e9ecc8
-  - FREE-JP-au-1410c6
+  - FREE-GB-au-f250d5
+  - 🇮🇹 意大利 | ITA 5
+  - 🇮🇹 意大利 | ITA 7
+  - '🇮🇹 意大利 | ITA #9'
+  - FREE-JP-au-2fc5a0
+  - 🇮🇹 意大利 | ITA 2
+  - FREE-US-au-6eb27e
+  - '🇬🇧 英国 | GBR #1'
+  - FREE-AE-au-cf049b
+  - FREE-GB-au-950836
+  - 🇬🇧25@exclavevpn
   - FREE-JP-au-be3ff5
-  - FREE-JP-au-8b835e
-  - FREE-US-au-635dad
-  - FREE-JP-au-92a173
-  - FREE-GB-au-c79f5b
-  - FREE-JP-au-fb66a7
-  - FREE-US-au-2bfb72
-  - FREE-DE-au-aa84c9
-  - FREE-SG-au-06c433
-  - FREE-DE-au-b19cdb
-  - '🇷🇺 俄罗斯 | RUS #2'
-  - FREE-NL-au-a29519
-  - FREE-CA-au-1b31a7
-  - FREE-US-au-a9f19c
+  - FREE-JP-au-1410c6
+  - FREE-DE-au-76ce3f
   - FREE-SG-au-510ea4
-  - FREE-NL-au-b7d55b
   - FREE-JP-au-8090ec
   - FREE-JP-au-979314
-  - FREE-NL-au-625199
-  - 🇳🇱 荷兰 | NLD 5
-  - FREE-NL-au-795f1f
-  - FREE-NL-au-2cd62b
+  - '🇷🇺 俄罗斯 | RUS #2'
+  - FREE-SG-au-06c433
+  - 🇩🇪 德国 | DEU
+  - FREE-SG-au-a1c4d8
+  - FREE-US-au-a9f19c
+  - 🇸🇬 新加坡 | SGP
   - FREE-SG-au-0a48cb
-  - FREE-AT-au-3edf76
-  - FREE-NL-au-3f9937
-  - FREE-GB-au-a995ed
+  - FREE-NL-au-2cd62b
+  - FREE-NL-au-86b8de
+  - FREE-NL-au-795f1f
+  - FREE-JP-au-b02aab
+  - FREE-NL-au-b7d55b
+  - FREE-NL-au-625199
   - FREE-SG-au-46941e
   - FREE-GB-au-4e98cd
-  - FREE-US-au-b47ce0
-  - 🇩🇪 德国 | DEU 10
-  - FREE-DE-au-694a4d
-  - FREE-FR-au-0f72c7
-  - FREE-FR-au-2ffa11
-  - FREE-FR-au-c36a6f
-  - FREE-NL-au-bf437e
-  - FREE-FR-au-52e370
-  - FREE-GB-au-950836
+  - FREE-DE-au-185588
   - FREE-DE-au-8d539f
-  - FREE-PL-au-867daf
-  - FREE-DE-au-6a59a1
   - FREE-KR-au-97644b
-  - FREE-SC-au-7c32f5
-  - FREE-SC-au-7ea2d9
-  - FREE-HK-au-30d16a
-  - 🇩🇪 德国 | DEU 8
-  - 🇷🇺 俄罗斯 | RUS 2
-  - FREE-PL-au-9bc5dd
-  - FREE-FR-au-b080a3
-  - FREE-AE-au-687641
-  - 🇮🇹 意大利 | ITA 5
-  - 🇷🇺 俄罗斯 | RUS 3
-  - FREE-ES-au-0ef2b0
-  - US - zhuhai.uk 02
+  - FREE-NL-au-a29519
+  - FREE-NL-au-3f9937
+  - FREE-FR-au-0f72c7
   - FREE-DE-au-3c29c5
-  - FREE-FR-au-2679f7
-  - FREE-PL-au-c445c1
-  - IE_speednode_0010
-  - FREE-PL-au-5bc558
-  - FREE-PL-au-7b3617
-  - IE_speednode_0009
-  - FREE-US-au-95105f
-  - FREE-DE-au-a3e45f
-  - FREE-CH-au-96688a
-  - FREE-PL-au-345f91
-  - 🇷🇺RU_1|946KB/s
-  - FREE-FI-au-478f6f
-  - 🇨🇭 瑞士 | CHE
-  - FREE-FI-au-b37d21
-  - FREE-DE-au-84a51e
-  - FREE-FI-au-fef325
-  - FREE-CY-au-50ca07
-  - FR_speednode_0008
-  - FREE-BR-au-4fad62
-  - EE - zhuhai.uk 01
-  - 🇪🇪EE_1|1.3MB/s
-  - FREE-FI-au-268734
-  - FREE-SG-au-8dae64
-  - FREE-DE-au-7c86b3
-  - FREE-SE-au-f47a1a
-  - 🇨🇭 瑞士 | CHE 2
-  - 🇧🇷 巴西 | BRA
-  - FREE-SC-au-483743
+  - FREE-US-au-b47ce0
+  - FREE-DE-au-694a4d
+  - FREE-GB-au-a995ed
+  - FREE-FR-au-c36a6f
+  - FREE-FR-au-52e370
+  - FREE-FR-au-2ffa11
+  - FREE-GB-au-9c22b6
+  - FREE-SC-au-7c32f5
+  - FREE-DE-au-6a59a1
   - 🇺🇸_US_美国_IPV4 (5)
-  - FREE-HK-au-74daa7
-  - FREE-JP-au-5720e0
-  - FREE-HK-au-bf2a5c
-  - FREE-NL-au-168be0
-  - FR_speednode_0007
-  - FREE-AT-au-4963da
-  - 🇩🇪 德国 | DEU 9
-  - FREE-SE-au-38048c
-  - 🇳🇱 荷兰 | NLD 3
-  - FREE-RU-au-0c6da6
-  - FREE-NL-au-9cacfe
-  - NL_speednode_0018
-  - 🇷🇺 俄罗斯 | RUS
-  - NL_speednode_0022
-  - NL_speednode_0015
-  - FREE-US-au-e92624
-  - FREE-SG-au-720dee
-  - AL - zhuhai.uk
-  - FREE-DE-au-9ec0df
-  - FREE-TW-au-f27b37
-  - NL_speednode_0016
-  - DE - zhuhai.uk 02
-  - FREE-BG-au-fc20fb
-  - NL_speednode_0020
-  - FREE-NL-au-74d5f4
-  - DE_speednode_0004
-  - 🇩🇪 德国 | DEU 12
-  - NL_speednode_0019
-  - NL - zhuhai.uk
-  - DK_speednode_0006
-  - FREE-SE-au-104d97
-  - FREE-AU-au-198eae
-  - 🇩🇪 德国 | DEU
-  - DK_speednode_0004
-  - FREE-BR-au-7046ce
-  - FREE-SG-au-a1c4d8
-  - DK_speednode_0005
-  - FREE-TW-au-152522
-  - FREE-BG-au-1d15d2
-  - FREE-KZ-au-31bce3
-  - FREE-NL-au-86b8de
-  - 🇳🇱 荷兰 | NLD 6
-  - HK - zhuhai.uk 02
-  - FREE-KZ-au-fec10d
-  - FREE-KZ-au-00e8c7
-  - 🇺🇸 美国 | USA 6
-  - FREE-TH-au-c1ff8f
+  - FREE-NL-au-bf437e
+  - 🇩🇪 德国 | DEU 3
+  - FREE-NL-au-020bce
+  - FREE-NL-au-90722d
+  - FREE-SG-au-8dae64
+  - FREE-ES-au-0ef2b0
+  - 🇩🇪 德国 | DEU 14
+  - 🇷🇺 俄罗斯 | RUS 3
+  - '🇬🇧 英国 | GBR #3'
+  - 🇷🇺 俄罗斯 | RUS 7
+  - 🇷🇺 俄罗斯 | RUS 2
+  - FREE-DE-au-7c86b3
+  - FREE-GB-au-a0ceb4
+  - FREE-PL-au-9bc5dd
+  - FREE-DE-au-84a51e
+  - FREE-DE-au-154d31
+  - 🇮🇹 意大利 | ITA 4
+  - IE_speednode_0010
+  - FREE-AE-au-687641
+  - FREE-US-au-635dad
+  - IE_speednode_0009
   - FREE-SC-au-b0a7de
-  - FREE-RU-au-91698e
-  - FREE-US-au-d78f3b
-  - FREE-RU-au-a34132
-  - 美国 407
-  - FREE-RU-au-00e175
-  - 🇩🇪 德国 | DEU 13
-  - 🇸🇬 新加坡 | SGP 2-2
-  - 🇳🇱 荷兰 | NLD
-  - BR - zhuhai.uk
-  - FREE-GB-au-167a5f
-  - DE - zhuhai.uk
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - RO_speednode_0024
-  - FREE-CA-au-099b7e
-  - SE - zhuhai.uk
-  - FREE-JP-au-98a9b0
-  - 美国 410
-  - FREE-DE-au-973c49
-  - MX - zhuhai.uk
-  - FREE-GB-au-37bff0
-  - FREE-GB-au-21c87a
+  - FREE-PL-au-867daf
+  - FREE-FR-au-b080a3
+  - FREE-FR-au-2679f7
+  - FREE-SC-au-483743
+  - FREE-PL-au-5bc558
+  - FREE-SC-au-7ea2d9
+  - FREE-PL-au-7b3617
+  - FREE-BR-au-4fad62
+  - 🇳🇱 荷兰 | NLD 3
+  - FREE-PL-au-345f91
+  - FREE-PL-au-c445c1
+  - 🇷🇺 俄罗斯 | RUS 5
+  - FREE-CH-au-96688a
+  - FREE-DE-au-a3e45f
+  - FREE-GB-au-521c7f
+  - 🇳🇱 荷兰 | NLD 8
+  - 🇩🇪 德国 | DEU 17
+  - FREE-SE-au-38048c
+  - 🇩🇪_DE_德国_IPV4
+  - FREE-US-au-0d21a8
+  - 🇳🇱 荷兰 | NLD 5
+  - FREE-DE-au-9ec0df
+  - FREE-HK-au-74daa7
+  - FREE-AT-au-4963da
+  - FREE-BR-au-7046ce
+  - FREE-SE-au-f47a1a
+  - FREE-FI-au-b37d21
+  - FR_speednode_0008
+  - FREE-NL-au-74d5f4
+  - 🇨🇿 捷克 | CZE
+  - 🇨🇿 捷克 | CZE 2
+  - 🇷🇺 俄罗斯 | RUS 4
+  - FREE-RU-au-0833ba
+  - 🇧🇷 巴西 | BRA
+  - FREE-FI-au-478f6f
   - 🇩🇪 德国 | DEU 2
-  - 🇩🇪 德国 | DEU 6
-  - FREE-IN-au-3fda79
-  - 🇩🇪 德国 | DEU 11
-  - FREE-SE-au-462e1c
-  - FREE-FI-au-386e60
-  - FREE-IN-au-7a7589
+  - FREE-FI-au-268734
+  - FREE-AU-au-198eae
+  - FR_speednode_0007
+  - FREE-TW-au-f27b37
+  - FREE-SG-au-720dee
+  - MX - zhuhai.uk
+  - FREE-NL-au-3cad21
+  - NL_speednode_0016
+  - NL_speednode_0015
+  - FREE-NL-au-9cacfe
+  - NL - zhuhai.uk
+  - NL_speednode_0018
+  - FREE-US-au-57a8b1
+  - NL_speednode_0022
+  - NL_speednode_0019
+  - FREE-GB-au-c79f5b
+  - DK_speednode_0004
+  - DE - zhuhai.uk 02
+  - FREE-SE-au-104d97
+  - NL_speednode_0020
+  - DK_speednode_0005
+  - FREE-TH-au-55db99
+  - DK_speednode_0006
+  - AL - zhuhai.uk
   - MX - zhuhai.uk 02
-  - FREE-IN-au-306238
+  - DE_speednode_0004
+  - FREE-BG-au-1d15d2
+  - FREE-NL-au-168be0
+  - FREE-BG-au-fc20fb
+  - FREE-HK-au-4fc8ac
+  - 🇫🇷 法国 | FRA
+  - FREE-RU-au-0c6da6
+  - FREE-JP-au-fc03bd
+  - 🇳🇱 荷兰 | NLD 2
+  - FREE-FI-au-c02f96
+  - 🇳🇱 荷兰 | NLD 4
+  - BR - zhuhai.uk
+  - FREE-KR-au-64e3ce
+  - FREE-KZ-au-00e8c7
+  - FREE-KZ-au-d0f735
+  - FREE-KZ-au-31bce3
+  - FREE-GB-au-41c509
+  - DE - zhuhai.uk
+  - FREE-GB-au-167a5f
+  - FREE-RU-au-00e175
+  - RO_speednode_0024
+  - 🇰🇷KR_2|1.7MB/s
   - KR - zhuhai.uk 02
+  - 🇷🇺 俄罗斯 | RUS 6
+  - FREE-FI-au-1b58f9
+  - FREE-RU-au-a34132
+  - FREE-GB-au-21c87a
+  - SE - zhuhai.uk
+  - FREE-AE-au-ed9aae
+  - FREE-FI-au-386e60
+  - HK - zhuhai.uk 02
+  - FREE-IN-au-7a7589
+  - FREE-IN-au-3fda79
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - HK - zhuhai.uk
+  - FREE-IN-au-306238
+  - FREE-HK-au-bf2a5c
+  - 🇦🇪 阿联酋 | ARE
+  - FREE-SG-au-10f5f9
+  - FREE-SG-au-73484c
   - FREE-SG-au-df3d13
   - FREE-SG-au-45adc9
   - FREE-SG-au-ec29a1
-  - FREE-SG-au-73484c
-  - FREE-SG-au-10f5f9
-  - 🇩🇪 德国 | DEU 17
-  - FREE-KR-au-64e3ce
-  - HK - zhuhai.uk
-  - 🇳🇱 荷兰 | NLD 7
+  - 🇸🇪 瑞典 | SWE
+  - FREE-FI-au-fef325
+  - FREE-HK-au-30d16a
+  - FREE-US-au-50e82b
+  - 🇸🇪 瑞典 | SWE 2
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - FREE-US-au-95105f
+  - 美国 410
   - KR - zhuhai.uk
-  - 🇩🇪 德国 | DEU 14
-  - FREE-TW-au-14d492
-  - 🇩🇪 德国 | DEU 15
-  - 🇦🇪 阿联酋 | ARE
-  - 🇺🇸 美国 | USA 5-2
-  - 🇩🇪 德国 | DEU 7
+  - FREE-US-au-056165
+  - 英国 032
+  - FREE-RU-au-91698e
+  - FREE-TW-au-152522
+  - FREE-GB-au-37bff0
+  - FREE-RU-au-d85598
+  - TH - zhuhai.uk 02
+  - TH - zhuhai.uk 04
+  - TH - zhuhai.uk
+  - 🇩🇪 德国 | DEU 4
+  - FREE-DE-au-38aa75
+  - TH - zhuhai.uk 03
+  - 🇳🇱 荷兰 | NLD 7
+  - 美国 407
+  - 🇪🇪EE_1|1.3MB/s
+  - FREE-JP-au-98a9b0
+  - FREE-AT-au-3edf76
+  - FREE-KZ-au-fec10d
+  - FREE-CA-au-099b7e
+  - 🇪🇪 爱沙尼亚 | EST 2
+  - FREE-US-au-52b9b9
   - FREE-SG-au-6659be
   - FREE-SG-au-01e664
-  - 🇩🇪 德国 | DEU 3
-  - 🇭🇰 香港 | HKG 3
-  - FREE-US-au-5945a6
-  - FREE-HK-au-4fc8ac
-  - FREE-US-au-540329
-  - 英国 032
-  - FREE-NL-au-020bce
-  - 🇷🇺 俄罗斯 | RUS 4
-  - FREE-GB-au-41c509
-  - FREE-NL-au-3cad21
-  - FREE-RU-au-d85598
-  - FREE-TW-au-e34437
-  - FREE-DE-au-154d31
-  - 🇱🇻LV_1|689KB/s
-  - FREE-US-au-714fc4
-  - 🇳🇱 荷兰 | NLD 2
-  - FREE-DE-au-09ce5a
-  - 🇭🇰 香港 | HKG 2
-  - FREE-FI-au-c02f96
-  - 英国 002
-  - FREE-FI-au-ad5ffe
-  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
-  - FREE-NL-au-736d5c
-  - FREE-HK-au-69dadb
-  - FREE-RU-au-0833ba
-  - 🇮🇩 印尼 | IDN
-  - FREE-CA-au-44f485
-  - TH - zhuhai.uk 03
-  - FREE-CY-au-6bfe6a
-  - 🇺🇸_US_美国_IPV4
-  - FREE-FI-au-1b58f9
-  - TH - zhuhai.uk 04
-  - FREE-FI-au-d8d31d
-  - 🇺🇸 美国 | USA
   - FREE-HK-au-c88917
-  - FREE-US-au-0d21a8
-  - 🇮🇱IL以色列丨yoyapai.com
-  - 🇰🇷KR_2|1.7MB/s
-  - FREE-US-au-57a8b1
-  - FREE-AE-au-ed9aae
-  - FREE-TR-au-a94393
+  - 英国 002
+  - FREE-TH-au-c1ff8f
+  - 🇺🇸_US_美国_IPV4
+  - FREE-FI-au-d8d31d
+  - 🇺🇸 美国 | USA 5-2
+  - FREE-US-au-2bfb72
   - 🇫🇷_FR_法国_IPV4
-  - TH - zhuhai.uk
-  - 🇳🇱 荷兰 | NLD-2
-  - FREE-TH-au-55db99
-  - 🇩🇪 德国 | DEU 16
-  - TH - zhuhai.uk 02
-  - FREE-US-au-77d859
-  - 🇮🇱 以色列 | ISR
-  - 🇸🇨_塞舌尔 (10)
-  - FREE-DE-au-debe06
-  - 🇳🇱NL荷兰丨yoyapai.com (2)
-  - FREE-US-au-15a441
-  - 🇭🇰 香港 | HKG
+  - FREE-FI-au-ad5ffe
+  - FREE-NL-au-736d5c
+  - FREE-US-au-3d6334
+  - FREE-DE-au-c9df1c
+  - 🇮🇱IL以色列丨yoyapai.com
   - FREE-JP-au-94bb2e
-  - FREE-NL-au-90722d
+  - FREE-US-au-714fc4
+  - 🇳🇱 荷兰 | NLD
+  - FREE-FR-au-bc9daf
+  - 🇳🇱 荷兰 | NLD-2
+  - FREE-US-au-d78f3b
+  - FREE-MY-au-c7c461
+  - 🇸🇨_塞舌尔 (10)
+  - FREE-US-au-77d859
+  - FREE-BY-au-2dd1f1
+  - 🇺🇸 美国 | USA 3
+  - 🇳🇱NL荷兰丨yoyapai.com (2)
+  - FREE-CY-au-6bfe6a
+  - FREE-HK-au-69dadb
+  - FREE-TR-au-a94393
+  - FREE-IR-au-9dede2
+  - FREE-JP-au-67e2f2
+  - FREE-CA-au-44f485
+  - 🇩🇪 德国 | DEU 9
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -4268,17 +4034,14 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - FREE-HK-au-30d16a
   - FREE-HK-au-74daa7
-  - FREE-HK-au-bf2a5c
+  - FREE-HK-au-4fc8ac
   - HK - zhuhai.uk 02
   - HK - zhuhai.uk
-  - 🇭🇰 香港 | HKG 3
-  - FREE-HK-au-4fc8ac
-  - 🇭🇰 香港 | HKG 2
-  - FREE-HK-au-69dadb
+  - FREE-HK-au-bf2a5c
+  - FREE-HK-au-30d16a
   - FREE-HK-au-c88917
-  - 🇭🇰 香港 | HKG
+  - FREE-HK-au-69dadb
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -4286,40 +4049,40 @@ proxy-groups:
 - name: JP-POOL
   type: url-test
   proxies:
-  - FREE-JP-au-58fca1
-  - FREE-JP-au-67e2f2
-  - FREE-JP-au-bb83ca
-  - FREE-JP-au-ef77a3
-  - FREE-JP-au-863e0e
-  - FREE-JP-au-4dfa95
-  - FREE-JP-au-b02aab
-  - FREE-JP-au-16539f
   - FREE-JP-au-61c45e
+  - FREE-JP-au-fb66a7
+  - FREE-JP-au-5720e0
+  - FREE-JP-au-d4fc1b
+  - FREE-JP-au-58fca1
+  - FREE-JP-au-15b571
+  - FREE-JP-au-16539f
+  - FREE-JP-au-4dfa95
+  - FREE-JP-au-92a173
   - FREE-JP-au-08f2a5
   - FREE-JP-au-4b786e
   - FREE-JP-au-7a5ffa
   - FREE-JP-au-ce6c25
-  - FREE-JP-au-524de9
-  - FREE-JP-au-d4fc1b
-  - FREE-JP-au-2fc5a0
-  - FREE-JP-au-e179b9
-  - FREE-JP-au-ee04f4
-  - FREE-JP-au-15b571
-  - FREE-JP-au-bf67e2
-  - FREE-JP-au-fc03bd
-  - FREE-JP-au-a95d2d
-  - FREE-JP-au-93dcd6
   - FREE-JP-au-e9ecc8
-  - FREE-JP-au-1410c6
-  - FREE-JP-au-be3ff5
+  - FREE-JP-au-ef77a3
+  - FREE-JP-au-524de9
   - FREE-JP-au-8b835e
-  - FREE-JP-au-92a173
-  - FREE-JP-au-fb66a7
+  - FREE-JP-au-e179b9
+  - FREE-JP-au-bb83ca
+  - FREE-JP-au-ee04f4
+  - FREE-JP-au-a95d2d
+  - FREE-JP-au-863e0e
+  - FREE-JP-au-bf67e2
+  - FREE-JP-au-93dcd6
+  - FREE-JP-au-2fc5a0
+  - FREE-JP-au-be3ff5
+  - FREE-JP-au-1410c6
   - FREE-JP-au-8090ec
   - FREE-JP-au-979314
-  - FREE-JP-au-5720e0
+  - FREE-JP-au-b02aab
+  - FREE-JP-au-fc03bd
   - FREE-JP-au-98a9b0
   - FREE-JP-au-94bb2e
+  - FREE-JP-au-67e2f2
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -4329,128 +4092,129 @@ proxy-groups:
   proxies:
   - FREE-US-au-ea917d
   - FREE-US-au-2c2981
-  - FREE-US-au-bdbd71
-  - FREE-US-au-2fc555
-  - FREE-US-au-2f9251
-  - FREE-US-au-04624e
-  - FREE-US-au-7e4f89
-  - FREE-US-au-70580e
-  - FREE-US-au-bb00bb
-  - FREE-US-au-505e3c
-  - FREE-US-au-8c1d7d
-  - FREE-US-au-026d64
-  - FREE-US-au-9ca6f4
-  - FREE-US-au-df614e
-  - FREE-US-au-09a514
-  - FREE-US-au-e86182
-  - FREE-US-au-787aac
-  - FREE-US-au-52b9b9
   - FREE-US-au-03c673
-  - FREE-US-au-ecd52a
-  - FREE-US-au-fd54e1
-  - FREE-US-au-6eb27e
-  - 🇺🇸 美国 | USA 2
+  - FREE-US-au-e86182
+  - FREE-US-au-540329
+  - FREE-US-au-09a514
   - US - zhuhai.uk 06
-  - 🇺🇸US_1|577KB/s
-  - FREE-US-au-db9a93
-  - FREE-US-au-e53ed4
-  - FREE-US-au-1881cc
-  - FREE-US-au-d748c3
-  - FREE-US-au-50e82b
-  - FREE-US-au-b3ed0c
-  - FREE-US-au-0b3eb6
-  - FREE-US-au-b0d955
-  - FREE-US-au-368dee
-  - FREE-US-au-5bff0e
-  - FREE-US-au-0fb8f8
-  - FREE-US-au-1070ad
-  - FREE-US-au-15a3e9
-  - FREE-US-au-373f57
-  - FREE-US-au-64584d
-  - FREE-US-au-faac5a
-  - FREE-US-au-4609bf
-  - FREE-US-au-8cedb5
-  - FREE-US-au-8938bc
-  - FREE-US-au-2b9d1e
-  - FREE-US-au-667874
-  - FREE-US-au-4ff8d9
-  - FREE-US-au-cb4694
-  - FREE-US-au-cea9fc
-  - FREE-US-au-e92a58
-  - FREE-US-au-775292
-  - FREE-US-au-590392
-  - FREE-US-au-94909e
-  - FREE-US-au-bbb934
-  - FREE-US-au-7e7aac
-  - FREE-US-au-c902ad
-  - 🇺🇸 美国 | USA 3
-  - FREE-US-au-a28299
-  - FREE-US-au-804c8f
-  - FREE-US-au-2f0060
-  - FREE-US-au-7f7e2c
-  - FREE-US-au-c0500c
-  - FREE-US-au-976386
-  - FREE-US-au-464ff2
-  - FREE-US-au-793a62
-  - FREE-US-au-8fc6be
-  - FREE-US-au-1023b4
-  - FREE-US-au-c52933
-  - FREE-US-au-2efb5b
-  - FREE-US-au-3787e5
-  - FREE-US-au-fd214b
-  - FREE-US-au-9c92bc
-  - FREE-US-au-11fc5e
-  - FREE-US-au-6ecd69
-  - FREE-US-au-a00499
-  - FREE-US-au-2436fd
-  - FREE-US-au-59cc26
-  - FREE-US-au-292110
-  - US - zhuhai.uk 05
-  - FREE-US-au-81c97c
-  - FREE-US-au-1a563e
-  - FREE-US-au-e8a110
-  - US - zhuhai.uk 03
-  - FREE-US-au-2a2679
-  - FREE-US-au-d055cd
-  - FREE-US-au-b2cb9b
-  - US - zhuhai.uk 04
-  - FREE-US-au-5821c2
-  - FREE-US-au-05fd0c
-  - FREE-US-au-40836c
-  - FREE-US-au-60806e
-  - 🇺🇸 美国 | USA 7
-  - FREE-US-au-ef48d7
-  - FREE-US-au-a6d03f
-  - FREE-US-au-1fa76f
-  - FREE-US-au-056165
+  - FREE-US-au-70580e
+  - FREE-US-au-9ca6f4
+  - FREE-US-au-8c1d7d
+  - FREE-US-au-2f9251
+  - FREE-US-au-7e4f89
   - FREE-US-au-33e09a
+  - FREE-US-au-8fc6be
+  - FREE-US-au-5bff0e
+  - FREE-US-au-e92624
+  - FREE-US-au-4609bf
+  - 🇺🇸 美国 | USA 6
+  - FREE-US-au-db9a93
+  - FREE-US-au-fd54e1
+  - FREE-US-au-e92a58
+  - FREE-US-au-2f0060
+  - FREE-US-au-2fc555
+  - FREE-US-au-04624e
+  - FREE-US-au-026d64
+  - FREE-US-au-787aac
+  - FREE-US-au-464ff2
+  - 🇺🇸US_1|577KB/s
+  - FREE-US-au-d748c3
+  - FREE-US-au-64584d
+  - FREE-US-au-5945a6
+  - FREE-US-au-15a441
+  - FREE-US-au-b3ed0c
+  - FREE-US-au-1070ad
+  - FREE-US-au-faac5a
+  - 🇺🇸 美国 | USA 4
+  - FREE-US-au-e53ed4
+  - FREE-US-au-0fb8f8
+  - FREE-US-au-8cedb5
+  - FREE-US-au-bb00bb
+  - FREE-US-au-cb4694
+  - FREE-US-au-df614e
+  - FREE-US-au-2b9d1e
+  - FREE-US-au-94909e
+  - FREE-US-au-667874
+  - FREE-US-au-15a3e9
+  - FREE-US-au-b0d955
+  - US - zhuhai.uk 03
+  - US - zhuhai.uk 04
+  - FREE-US-au-b2cb9b
+  - US - zhuhai.uk 05
+  - FREE-US-au-373f57
+  - FREE-US-au-2efb5b
+  - FREE-US-au-1881cc
+  - FREE-US-au-ecd52a
+  - FREE-US-au-c0500c
+  - FREE-US-au-4ff8d9
+  - FREE-US-au-0b3eb6
+  - FREE-US-au-11fc5e
+  - FREE-US-au-e8a110
+  - FREE-US-au-7f7e2c
+  - FREE-US-au-fd214b
+  - FREE-US-au-7e7aac
+  - FREE-US-au-1fa76f
+  - FREE-US-au-793a62
+  - FREE-US-au-8938bc
+  - FREE-US-au-976386
+  - FREE-US-au-bbb934
+  - FREE-US-au-804c8f
+  - FREE-US-au-590392
+  - FREE-US-au-1023b4
+  - FREE-US-au-40836c
+  - FREE-US-au-9c92bc
+  - FREE-US-au-c52933
+  - FREE-US-au-775292
+  - FREE-US-au-bdbd71
+  - FREE-US-au-a28299
+  - FREE-US-au-cea9fc
+  - FREE-US-au-a00499
+  - FREE-US-au-05fd0c
+  - FREE-US-au-2436fd
+  - FREE-US-au-505e3c
+  - FREE-US-au-d055cd
+  - FREE-US-au-59cc26
+  - FREE-US-au-368dee
+  - FREE-US-au-292110
+  - FREE-US-au-81c97c
   - US - zhuhai.uk
-  - FREE-US-au-3d6334
-  - FREE-US-au-c8efdc
+  - FREE-US-au-3787e5
+  - FREE-US-au-1a563e
+  - 🇺🇸 美国 | USA
+  - FREE-US-au-ef48d7
+  - FREE-US-au-6ecd69
+  - US - zhuhai.uk 02
+  - FREE-US-au-5821c2
+  - FREE-US-au-a6d03f
+  - FREE-US-au-60806e
+  - FREE-US-au-2a2679
+  - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 5
-  - FREE-US-au-635dad
-  - FREE-US-au-2bfb72
+  - FREE-US-au-c902ad
+  - 🇺🇸 美国 | USA 7
+  - FREE-US-au-c8efdc
+  - FREE-US-au-6eb27e
   - FREE-US-au-a9f19c
   - FREE-US-au-b47ce0
-  - US - zhuhai.uk 02
-  - FREE-US-au-95105f
   - 🇺🇸_US_美国_IPV4 (5)
-  - FREE-US-au-e92624
-  - 🇺🇸 美国 | USA 6
-  - FREE-US-au-d78f3b
-  - 美国 407
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - 美国 410
-  - 🇺🇸 美国 | USA 5-2
-  - FREE-US-au-5945a6
-  - FREE-US-au-540329
-  - FREE-US-au-714fc4
-  - 🇺🇸_US_美国_IPV4
-  - 🇺🇸 美国 | USA
+  - FREE-US-au-635dad
   - FREE-US-au-0d21a8
   - FREE-US-au-57a8b1
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - FREE-US-au-50e82b
+  - FREE-US-au-95105f
+  - 美国 410
+  - FREE-US-au-056165
+  - 美国 407
+  - FREE-US-au-52b9b9
+  - 🇺🇸_US_美国_IPV4
+  - 🇺🇸 美国 | USA 5-2
+  - FREE-US-au-2bfb72
+  - FREE-US-au-3d6334
+  - FREE-US-au-714fc4
+  - FREE-US-au-d78f3b
   - FREE-US-au-77d859
-  - FREE-US-au-15a441
+  - 🇺🇸 美国 | USA 3
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -4460,34 +4224,34 @@ proxy-groups:
   proxies:
   - FREE-US-au-ea917d
   - FREE-US-au-2c2981
-  - FREE-US-au-bdbd71
-  - FREE-US-au-2fc555
-  - FREE-CA-au-ada29c
-  - FREE-US-au-2f9251
-  - FREE-US-au-04624e
-  - FREE-US-au-7e4f89
-  - FREE-US-au-70580e
-  - FREE-US-au-bb00bb
-  - FREE-US-au-505e3c
-  - FREE-US-au-8c1d7d
-  - FREE-US-au-026d64
-  - FREE-US-au-9ca6f4
-  - FREE-US-au-df614e
-  - FREE-US-au-09a514
-  - FREE-US-au-e86182
-  - FREE-US-au-787aac
-  - FREE-US-au-52b9b9
   - FREE-US-au-03c673
-  - FREE-US-au-ecd52a
-  - FREE-US-au-fd54e1
-  - FREE-US-au-6eb27e
-  - 🇺🇸 美国 | USA 2
+  - FREE-US-au-e86182
+  - FREE-US-au-540329
+  - FREE-US-au-09a514
   - US - zhuhai.uk 06
-  - 🇺🇸US_1|577KB/s
+  - FREE-US-au-70580e
+  - FREE-US-au-9ca6f4
+  - FREE-US-au-8c1d7d
+  - FREE-US-au-2f9251
+  - FREE-US-au-7e4f89
+  - FREE-US-au-33e09a
+  - FREE-US-au-8fc6be
+  - FREE-US-au-5bff0e
+  - FREE-US-au-e92624
+  - FREE-US-au-4609bf
+  - 🇺🇸 美国 | USA 6
   - FREE-US-au-db9a93
-  - FREE-CA-au-cf4b96
-  - FREE-US-au-e53ed4
-  - FREE-US-au-1881cc
+  - FREE-US-au-fd54e1
+  - FREE-US-au-e92a58
+  - FREE-US-au-2f0060
+  - FREE-US-au-2fc555
+  - FREE-US-au-04624e
+  - FREE-US-au-026d64
+  - FREE-US-au-787aac
+  - FREE-US-au-464ff2
+  - 🇺🇸US_1|577KB/s
+  - FREE-US-au-d748c3
+  - FREE-US-au-64584d
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
